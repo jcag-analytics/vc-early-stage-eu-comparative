@@ -1,0 +1,70 @@
+Sources DE à archiver dans ce dossier (téléchargement = action humaine, H-06/H-08). Liste extraite du registre data/processed/grille_comparative.xlsx (feuille _sources).
+
+Der deutsche Beteiligungskapitalmarkt im Jahr 2025 (BVK-Statistik 2025) — BVK — Bundesverband Beteiligungskapital [A] (accès 2026-12-10)
+  https://www.bvkap.de/files/content/Statistiken/Statistik%20Deutschland/pdfs/20260311_BVK-Statistik_2025_Charts_final.pdf
+
+KfW Capital im Geschäftsjahr 2025 (Berichtsportal KfW) — KfW Capital [A] (accès 2026-12-10)
+  https://www.kfw.de/%C3%9Cber-die-KfW/Berichtsportal/Berichterstattung-2025/KfW-Capital/
+
+KfW Capital — Pressemitteilung vom 26.02.2026 (bilan 2025) — KfW Capital [A] (accès 2026-12-10)
+  https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_882944.html
+
+EY Startup-Barometer Deutschland — Januar 2026 — EY [B] (accès 2026-12-10)
+  https://www.ey.com/de_de/functional/forms/download/2026/01/ey-startup-barometer-januar-2026
+
+High-Tech Gründerfonds — ESG Report 2025 — High-Tech Gründerfonds Management GmbH [C] (accès 2026-12-10)
+  https://www.htgf.de/wp-content/uploads/2026/10/HTGF-ESG-Report-2025_DE-1.pdf
+
+Germany — startup ecosystem profile (Dealroom) — Dealroom.co [B] (accès 2026-12-10)
+  https://dealroom.co/countries/germany/
+
+Start-up-Strategie der Bundesregierung (27.07.2022) — Bundesministerium für Wirtschaft und Energie (ex-BMWK, H-11) [A] (accès 2026-12-10)
+  https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Publikationen/Existenzgruendung/start-up-strategie-der-bundesregierung.html
+
+So hilft die Start-up-Strategie jungen Unternehmen (archive Bundesregierung) — Presse- und Informationsamt der Bundesregierung [A] (accès 2026-12-10)
+  https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/start-up-strategie-2076422
+
+KfW Capital — Pressemitteilung vom 05.03.2025 (Zukunftsfonds) — KfW Capital [A] (accès 2026-12-10)
+  https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_841088.html
+
+Mikroelektronik als Schlüsseltechnologie in Europa stärken (BMWE) — Bundesministerium für Wirtschaft und Energie (ex-BMWK, H-11) [A] (accès 2026-12-10)
+  https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Industrie/mikroelektronik.html
+
+Neue Forschungszulage in Deutschland (Schlaglichter der Wirtschaftspolitik 02/2020) — Bundesministerium für Wirtschaft und Energie (ex-BMWK, H-11) [A] (accès 2026-12-10)
+  https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2020/02/kapitel-1-10-neue-forschungszulage-in-deutschland.html
+
+Deutscher Bundestag Drucksache 21/7999 (10.09.2026) — Unterrichtung durch die Bundesregierung (Forschungszulage) — Deutscher Bundestag [A] (accès 2026-12-10)
+  https://dserver.bundestag.de/btd/21/079/2107999.pdf
+
+Deutscher Bundestag Drucksache 21/472 (12.06.2025) — Antwort der Bundesregierung — Deutscher Bundestag [A] (accès 2026-12-10)
+  https://dserver.bundestag.de/btd/21/004/2100472.pdf
+
+Zukunftsfinanzierungsgesetz auf den Weg gebracht (Bundesregierung, 24.11.2023) — Presse- und Informationsamt der Bundesregierung [A] (accès 2026-12-10)
+  https://www.bundesregierung.de/breg-de/aktuelles/zukunftsfinanzierungsgesetz-2213554
+
+ERP-VC-Fondsinvestments und Investition im Rahmen des ERP und der Zukunftsfonds-Wachstumsfazilität (Förderdatenbank) — Bundesministerium für Wirtschaft und Energie (ex-BMWK, H-11) [A] (accès 2026-12-10)
+  https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/erp-fondsinvestment.html
+
+High-Tech Gründerfonds (HTGF) — Förderdatenbank — Bundesministerium für Wirtschaft und Energie (ex-BMWK, H-11) [A] (accès 2026-12-10)
+  https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/high-tech-gruenderfonds-bund.html
+
+Rückgarantien des Bundes und der Länder — Förderdatenbank — Bundesministerium für Wirtschaft und Energie (ex-BMWK, H-11) [A] (accès 2026-12-10)
+  https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/rueckgarantien-laender-bund.html
+
+Beteiligungsfinanzierung — Dossier Mittelstandsfinanzierung (BMWE) — Bundesministerium für Wirtschaft und Energie (ex-BMWK, H-11) [A] (accès 2026-12-10)
+  https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/Mittelstandsfinanzierung/beteiligungsfinanzierung.html
+
+KfW Research — Dashboard VC Market Q4 2025 (données Dealroom.co, état au 05.01.2026) — KfW Research (groupe KfW) [A] (accès 2026-12-10)
+  https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025_EN.pdf
+
+Nationale Venture Capital-Märkte im Vergleich (KfW Research, Meldung vom 11.12.2025) — KfW Research [A] (accès 2026-12-10)
+  https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_874304.html
+
+Nationale Venture Capital-Märkte im Vergleich (Volkswirtschaft Kompakt Nr. 255, 11.12.2025, S. Viete) — KfW Research [A] (accès 2026-12-10)
+  https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Volkswirtschaft-Kompakt/One-Pager-2025/VK-Nr.-255-Dezember-2025-VC-Investitionen.pdf
+
+Tech.eu Funding Explorer API — tours Series A Allemagne 2024-2025 — Tech.eu [C] (accès 2026-12-11)
+  https://funding.tech.eu/api/v1/rounds?country=Germany&stage=Series+A&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100
+
+Tech.eu Funding Explorer API — tours Seed Allemagne 2024-2025 — Tech.eu [C] (accès 2026-12-11)
+  https://funding.tech.eu/api/v1/rounds?country=Germany&stage=Seed&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100

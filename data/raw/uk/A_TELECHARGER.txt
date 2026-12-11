@@ -1,0 +1,73 @@
+Sources UK à archiver dans ce dossier (téléchargement = action humaine, H-06/H-08). Liste extraite du registre data/processed/grille_comparative.xlsx (feuille _sources).
+
+Report on Investment Activity 2025 (UK Private Capital, ex-BVCA, 05/05/2026) — UK Private Capital (ex-BVCA) [A] (accès 2026-12-10)
+  https://www.ukprivatecapital.co.uk/resource/report-on-investment-activity-2025.html
+
+Small Business Equity Tracker 2026 — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/our-impact/research-and-publications/small-business-equity-tracker-2026
+
+Nations and Regions Tracker 2025 (07/10/2025) — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/about/research-and-publications/nations-and-regions-tracker-2025
+
+KPMG UK — Venture Pulse Q2 2025 (communiqué du 17/07/2025) — KPMG UK [B] (accès 2026-12-10)
+  https://kpmg.com/uk/en/media/press-releases/2025/07/uk-vc-investment-falls-to-lowest-level.html
+
+United Kingdom — startup ecosystem profile (Dealroom) — Dealroom.co [B] (accès 2026-12-10)
+  https://dealroom.co/countries/united-kingdom/
+
+The Deal 2026 (Beauhurst, avec Mercia Ventures) — Beauhurst [C] (accès 2026-12-10)
+  https://www.beauhurst.com/research/the-deal-2026/
+
+New £375 million scheme ... Future Fund: Breakthrough opens for applications (GOV.UK, 20/07/2021) — HM Government (GOV.UK) [A] (accès 2026-12-10)
+  https://www.gov.uk/government/news/new-375-million-scheme-to-drive-investment-in-innovative-firms-of-the-future-opens-for-applications
+
+Statement of strategic priorities to the British Business Bank (GOV.UK, 21/10/2025) — Department for Business and Trade and HM Treasury [A] (accès 2026-12-10)
+  https://www.gov.uk/government/publications/statement-of-strategic-priorities-to-the-british-business-bank
+
+Patient Capital Review (HM Treasury, GOV.UK) — HM Treasury [A] (accès 2026-12-10)
+  https://www.gov.uk/government/publications/patient-capital-review
+
+Autumn Budget 2017 — Financing growth in innovative firms — HM Treasury [A] (accès 2026-12-10)
+  https://assets.publishing.service.gov.uk/media/5a82e1c7ed915d74e34040a3/Financing_growth_in_innovative_firms.pdf
+
+Enterprise Investment Scheme and Seed Enterprise Investment Scheme: 2026 (HMRC) — HM Revenue and Customs [A] (accès 2026-12-10)
+  https://www.gov.uk/government/statistics/enterprise-investment-scheme-and-seed-enterprise-investment-scheme-may-2026/enterprise-investment-scheme-and-seed-enterprise-investment-scheme-2026
+
+Research shows early positive impact of British Business Bank's Nations and Regions Investment Funds — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/news-and-events/news/research-shows-early-positive-impact-british-business-banks-nations-and-regions-investment-funds
+
+British Business Bank publishes five-year strategic plan (24/11/2025) — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-publishes-five-year-strategic-plan-deliver-step-change-smaller-business
+
+£2.5bn British Patient Capital Programme launched (13/06/2018) — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/news-and-events/news/2-5bn-british-patient-capital-programme-launched-enable-long-term-investment-innovative-companies-across-uk
+
+British Business Bank doubles maximum potential commitment for new Enterprise Capital Funds to £50m (28/04/2014) — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-doubles-maximum-potential-commitment-new-enterprise
+
+Future Fund: Breakthrough (page British Business Bank) — British Business Bank [A] (accès 2026-12-10)
+  https://british-business-bank.co.uk/ourpartners/future-fund-breakthrough
+
+Equity investment in smaller UK businesses hit a record £18.1 billion last year (Small Business Equity Tracker 2022) — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/news-and-events/news/equity-investment-smaller-uk-businesses-hit-record-ps181-billion-last-year
+
+UK small business equity investment declined 11% in 2022 (Small Business Equity Tracker 2023) — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/news-and-events/news/uk-small-business-equity-investment-declined-11-in-2022-driven-by-a-downturn-in-market-conditions-in-second-half-of-the-year-as-ongoing-market-challenges-continue-into-2023
+
+Small Business Equity Tracker 2024 — British Business Bank [A] (accès 2026-12-10)
+  https://british-business-bank.co.uk/about/research-and-publications/small-business-equity-tracker-2024
+
+Small Business Equity Tracker 2025 — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/about-research-and-publications/small-business-equity-tracker-2025
+
+Final Future Fund data shows scheme completed £1.14bn of Convertible Loan Agreements — British Business Bank [A] (accès 2026-12-10)
+  https://www.british-business-bank.co.uk/news-and-events/news/final-future-fund-final-data-shows-scheme-completed-1-14bn-of-convertible-loan-agreements
+
+Tech.eu Funding Explorer API — tours Seed Royaume-Uni 2024-2025 — Tech.eu [C] (accès 2026-12-11)
+  https://funding.tech.eu/api/v1/rounds?country=United+Kingdom&stage=Seed&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100
+
+Tech.eu Funding Explorer API — tours Series A Royaume-Uni 2024-2025 — Tech.eu [C] (accès 2026-12-11)
+  https://funding.tech.eu/api/v1/rounds?country=United+Kingdom&stage=Series+A&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100
+
+Tech.eu Funding Explorer API — tours Series A Royaume-Uni 2024-2025 — Tech.eu [C] (accès 2026-12-11)
+  https://funding.tech.eu/api/v1/rounds?country=United+Kingdom&stage=Series+A&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100&after=2024-10-31__1661A6EB-5EED-4B1D-A504-598337C8C5E7

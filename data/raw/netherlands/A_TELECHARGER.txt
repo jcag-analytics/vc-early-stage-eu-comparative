@@ -1,0 +1,15 @@
+PDF et fichiers sources à archiver dans data/raw/netherlands/ (action humaine, H-06 / H-08) — phase P3, accès 2026-12-10
+
+Databestanden en publicaties — Trendrapport Nederland 2007–2025 (NVP) — https://nvp.nl/feiten-cijfers/marktcijfers/archief/
+State of Dutch Tech Report 2025 (PDF) — https://techleap.nl/wp-content/uploads/sites/2/2025/02/State-of-Dutch-Tech-Report-2025-updated.pdf
+Position paper — Ronde Tafel Belastingmaatregelen ter ondersteuning van startups en scaleups (Techleap, juin 2026) — https://app.1848.nl/static/pdf/73/f8/73f867f71cf84d37140f6a4a7e7834307446051a.pdf
+Jaarverslag WBSO in 2025 (RVO) — https://www.rvo.nl/sites/default/files/2026-05/Focus-Jaarverslag-WBSO-in-2025_0.pdf
+Kamerstuk 35 123, L — Brief van de Minister van EZK (16/01/2020) — https://zoek.officielebekendmakingen.nl/kst-35123-L.pdf
+Kamerstuk 35 123, D — Memorie van antwoord (Eerste Kamer 2018-2019) — https://zoek.officielebekendmakingen.nl/kst-35123-D.pdf
+Staatscourant 2024, 22500 — Besluit houdende instelling van een Ministerie van Klimaat en Groene Groei — https://zoek.officielebekendmakingen.nl/stcrt-2024-22500.pdf
+State of European Tech 2025 (Atomico, PDF diffusé par la CVCA) — https://cvca.hr/wp-content/uploads/2025/12/Atomico-Report_2025.pdf
+EIF VC Survey 2024: Market sentiment (Working Paper 2024/99) — https://eif.org/news_centre/publications/eif-vc-survey-2024-market-sentiment.pdf
+2025 Annual European Venture Report (PitchBook, 16/01/2026) — https://pitchbook.brightspotcdn.com/70/83/15a4345c4320bd9b4578df7183cf/2025-annual-european-venture-report.pdf
+Exchange rate statistics (16-11-2026) — II.3 End-of-year rates and annual averages (taux de référence BCE) — https://www.bundesbank.de/resource/blob/810492/db0cac22b2b902b7b56a386aa09092f2/472B63F073F071307366337C94F8C870/wk1e1213-data.pdf
+
+NVP : télécharger aussi « Trendrapport Nederland 2007–2025 (xlsx) » depuis la page Databestanden en publicaties (débloque E288).

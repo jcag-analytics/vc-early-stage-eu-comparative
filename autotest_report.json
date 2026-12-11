@@ -1,0 +1,64 @@
+{
+ "phase": "P8",
+ "t0": "2026-12-11T09:00:54Z",
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "C0_journal_present": {
+   "pass": true,
+   "detail": "./execution_log.jsonl"
+  },
+  "C1_exigences_traitees": {
+   "pass": true,
+   "detail": "manquants: []"
+  },
+  "C2_zero_etat_intermediaire": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "C3_verified_sources": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "C5_annotations_egal_journal": {
+   "pass": true,
+   "detail": "annotées sans VERIFIED: [] | VERIFIED non annotées: []"
+  },
+  "C6_annotations_bien_formees": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "C7_zero_pdf": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "C8_grille_complete": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "C9_tags_fiabilite": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "C10_zero_formulation_molle": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "C11_nb_locked_egal_nb_annotations": {
+   "pass": true,
+   "detail": "journal=789 annotations=789"
+  },
+  "C12_registre_sources": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "C13_une_source_par_phrase": {
+   "pass": true,
+   "detail": "0 phrase(s) sans source : []"
+  },
+  "C14_linkedin_derive_sans_ajout": {
+   "pass": true,
+   "detail": "le .txt doit être produit par : python3 autotest_t7.py --strip <annotee.md> <a_publier.txt>"
+  }
+ }
+}

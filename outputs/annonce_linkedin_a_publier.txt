@@ -1,0 +1,15 @@
+Nouveau paper : comment les politiques publiques nationales façonnent le VC early stage européen.
+
+J'ai comparé la France, l'Allemagne, le Royaume-Uni et les Pays-Bas avec une grille fixe de 17 variables, appliquée de façon identique aux quatre pays. Chaque donnée est classée selon sa fiabilité, de A à C, et chaque phrase du paper renvoie à sa source.
+
+Premier constat : les quatre États interviennent avec le même instrument, un investisseur public national qui place des capitaux dans des fonds privés. En Allemagne, KfW Capital est ainsi investi dans 153 fonds VC. Les outils divergent ensuite : la France garantit la moitié des apports des sociétés de capital-risque, alors qu'aucune garantie publique sur les fonds propres n'est recensée au Royaume-Uni.
+
+Deuxième constat : les marchés diffèrent fortement par leur taille, et, entre 2020 et le 3e trimestre 2025, seul le Royaume-Uni dépasse l'Allemagne en volume annuel moyen de VC. Selon KfW Research, le VC pèse **0,73 %** du PIB au Royaume-Uni, contre **0,24 %** en Allemagne. Mais ces séries mêlent tous les stades et ne permettent pas de classer les modèles.
+
+Troisième constat, le plus net : **32 des 68 cellules** de la grille restent vides, toutes dans le pilier qui mesure la structure du VC early stage. Dans aucun des quatre pays, une série publique n'isole les tours de pre-seed, de seed et de série A jusqu'à 15 M€.
+
+Le paper identifie néanmoins trois transferts possibles entre pays : une garantie publique sur les fonds propres, un prêt public de matching et une incitation fiscale à l'investisseur. Il propose aussi une priorité statistique : une série par tour et par stade, et un suivi contrefactuel des fonds soutenus.
+
+Le paper complet est en pièce jointe, avec ses quatre annexes : grille brute, sources, méthodologie et principaux deals 2024-2025. Données, code et graphiques sont en accès libre sur GitHub.
+
+Retours et critiques bienvenus : lien dans la bio.

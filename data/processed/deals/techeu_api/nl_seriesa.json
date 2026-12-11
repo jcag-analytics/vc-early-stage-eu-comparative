@@ -1,0 +1,1492 @@
+{
+ "base_url": "https://funding.tech.eu/api/v1/rounds?country=Netherlands&stage=Series+A&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100",
+ "pages": [
+  {
+   "url": "https://funding.tech.eu/api/v1/rounds?country=Netherlands&stage=Series+A&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100",
+   "accessed": "2026-12-11T09:06:32Z",
+   "response": {
+    "data": [
+     {
+      "id": "341AFA99-D69A-4345-9A4C-A8E82A8AA5CE",
+      "url": "/deals/341AFA99-D69A-4345-9A4C-A8E82A8AA5CE",
+      "pageUrl": "https://funding.tech.eu/deals/341AFA99-D69A-4345-9A4C-A8E82A8AA5CE",
+      "date": "2025-12-16",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 19300000,
+      "amountEurStored": 19300000,
+      "amountNative": 19300000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "9F82D7DE-6EE8-4693-B00B-02B314D832C4",
+       "name": "Founteyn",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/founteyn-9f82d7de",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Foodtech"
+       ]
+      },
+      "investors": [
+       "Leysern Aquacore",
+       "ABP",
+       "APG",
+       "Flying Fish"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C9BB9D61-A181-4265-81E6-71D1C6EEC89C",
+      "url": "/deals/C9BB9D61-A181-4265-81E6-71D1C6EEC89C",
+      "pageUrl": "https://funding.tech.eu/deals/C9BB9D61-A181-4265-81E6-71D1C6EEC89C",
+      "date": "2025-12-10",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "99A9BDF1-A837-404F-B9EC-B197941CCAE3",
+       "name": "Wakuli",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/wakuli-99a9bdf1",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Foodtech"
+       ]
+      },
+      "investors": [
+       "Rabobank",
+       "European Circular Bioeconomy Fund (ECBF)"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "4C07B084-8144-406C-9D56-7CFD26D10E7D",
+      "url": "/deals/4C07B084-8144-406C-9D56-7CFD26D10E7D",
+      "pageUrl": "https://funding.tech.eu/deals/4C07B084-8144-406C-9D56-7CFD26D10E7D",
+      "date": "2025-11-11",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10000000,
+      "amountEurStored": 10000000,
+      "amountNative": 10000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "C730E3D6-AB8C-4510-B9EE-18FB1D01D592",
+       "name": "SAIA Agrobotics",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/saia-agrobotics-c730e3d6",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Robotics"
+       ]
+      },
+      "investors": [
+       "European Innovation Council (EIC) Fund",
+       "Oost NL",
+       "Navus Ventures",
+       "CHECK24 Impact"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "55964CD0-AFD9-43B3-9A7B-075C48655E49",
+      "url": "/deals/55964CD0-AFD9-43B3-9A7B-075C48655E49",
+      "pageUrl": "https://funding.tech.eu/deals/55964CD0-AFD9-43B3-9A7B-075C48655E49",
+      "date": "2025-10-24",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 18600000,
+      "amountEurStored": 18600000,
+      "amountNative": 18600000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "E3E2D271-4EDD-4FAD-945B-5A5017FD00BC",
+       "name": "TRACT",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/tract-e3e2d271",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Icos Capital"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "96992833-5957-40C1-9929-2D43D6328785",
+      "url": "/deals/96992833-5957-40C1-9929-2D43D6328785",
+      "pageUrl": "https://funding.tech.eu/deals/96992833-5957-40C1-9929-2D43D6328785",
+      "date": "2025-10-02",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 28075549,
+      "amountEurStored": 28175436,
+      "amountNative": 33000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1754,
+       "asOf": "2025-10-02",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "D48C5564-878C-4893-B086-98D7A7BA3A8C",
+       "name": "Oneleet",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/oneleet-d48c5564",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Cybersecurity"
+       ]
+      },
+      "investors": [
+       "Frank Slootman",
+       "Dawn Capital",
+       "new investors",
+       "Arash Ferdowsi",
+       "Y Combinator"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "10C4995F-BDA3-4383-BD7A-FFBD39392C21",
+      "url": "/deals/10C4995F-BDA3-4383-BD7A-FFBD39392C21",
+      "pageUrl": "https://funding.tech.eu/deals/10C4995F-BDA3-4383-BD7A-FFBD39392C21",
+      "date": "2025-10-02",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5104645,
+      "amountEurStored": 5122806,
+      "amountNative": 6000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1754,
+       "asOf": "2025-10-02",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "4E1F81C4-68BF-4C91-80A3-A653D025E9B6",
+       "name": "Dashmote",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/dashmote-4e1f81c4",
+       "city": "Amsterdam",
+       "founded": 2014,
+       "sectors": [
+        "Media",
+        "Marketing"
+       ]
+      },
+      "investors": [
+       "Blossom Street Ventures",
+       "Rabobank"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C1CD146B-633C-4758-B50B-9A84F8F7510C",
+      "url": "/deals/C1CD146B-633C-4758-B50B-9A84F8F7510C",
+      "pageUrl": "https://funding.tech.eu/deals/C1CD146B-633C-4758-B50B-9A84F8F7510C",
+      "date": "2025-09-29",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 18000000,
+      "amountEurStored": 18000000,
+      "amountNative": 18000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5E4B1743-C2FA-46BC-8928-394DDA23B129",
+       "name": "Polars",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/polars-5e4b1743",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Accel",
+       "Bain Capital Partners"
+      ],
+      "source": {
+       "domain": "techcrunch.com",
+       "tier": "tier1"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "A2740A45-A683-47E0-A495-8D78C9B27339",
+      "url": "/deals/A2740A45-A683-47E0-A495-8D78C9B27339",
+      "pageUrl": "https://funding.tech.eu/deals/A2740A45-A683-47E0-A495-8D78C9B27339",
+      "date": "2025-09-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 25555840,
+      "amountEurStored": 25533023,
+      "amountNative": 30000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1739,
+       "asOf": "2025-09-25",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "DB8A115B-4DFE-46BF-A787-D66551261142",
+       "name": "Light",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/light-db8a115b",
+       "city": "Copenhagen",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Seedcamp",
+       "Thomas WOLF",
+       "Entrée Capital",
+       "Balderton Capital",
+       "Atomico",
+       "Charles Songhurst",
+       "Cherry Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "84B5C810-0AAF-4126-8659-112E20C630AE",
+      "url": "/deals/84B5C810-0AAF-4126-8659-112E20C630AE",
+      "pageUrl": "https://funding.tech.eu/deals/84B5C810-0AAF-4126-8659-112E20C630AE",
+      "date": "2025-09-10",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6000000,
+      "amountEurStored": 6000000,
+      "amountNative": 6000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "8CFD7174-8B73-49A6-8A34-E00A7CE73EDE",
+       "name": "Naq",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/naq-8cfd7174",
+       "city": "Hague",
+       "founded": null,
+       "sectors": [
+        "Cybersecurity"
+       ]
+      },
+      "investors": [
+       "Automate Health"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "F9BC7764-7AF7-4FFD-A1C2-B471F02D996A",
+      "url": "/deals/F9BC7764-7AF7-4FFD-A1C2-B471F02D996A",
+      "pageUrl": "https://funding.tech.eu/deals/F9BC7764-7AF7-4FFD-A1C2-B471F02D996A",
+      "date": "2025-09-02",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "DE86B069-988F-4BCA-B168-5DFB827DBA89",
+       "name": "Roseman Labs",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/roseman-labs-de86b069",
+       "city": "Utrecht",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Spacewalk VC",
+       "NP Hard Ventures",
+       "Swiss Post Ventures",
+       "G+D Ventures",
+       "Mozilla Ventures",
+       "NGS Capital",
+       "Matterwave Ventures"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "010DBE11-A0C0-429A-9AFD-A2FE142F7A6D",
+      "url": "/deals/010DBE11-A0C0-429A-9AFD-A2FE142F7A6D",
+      "pageUrl": "https://funding.tech.eu/deals/010DBE11-A0C0-429A-9AFD-A2FE142F7A6D",
+      "date": "2025-07-10",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15000000,
+      "amountEurStored": 15000000,
+      "amountNative": 15000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "DB1803B2-683D-4EBB-BFF3-192F197FD9C2",
+       "name": "QuiX Quantum",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/quix-quantum-db1803b2",
+       "city": "Enschede",
+       "founded": null,
+       "sectors": [
+        "Deeptech"
+       ]
+      },
+      "investors": [
+       "PhotonVentures",
+       "Invest NL",
+       "FORWARD.one",
+       "EIC Fund",
+       "Oost NL"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "2AAC52D5-981B-4BEB-AE4E-E57AC0DE42D6",
+      "url": "/deals/2AAC52D5-981B-4BEB-AE4E-E57AC0DE42D6",
+      "pageUrl": "https://funding.tech.eu/deals/2AAC52D5-981B-4BEB-AE4E-E57AC0DE42D6",
+      "date": "2025-07-07",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6000000,
+      "amountEurStored": 6000000,
+      "amountNative": 6000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "F66BB4AC-34A7-430C-8809-0727031B0FBB",
+       "name": "Plasmacure",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/plasmacure-f66bb4ac",
+       "city": "Nijmegen",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "strategic consortium",
+       "Venture Medical"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "ACDDD3EB-46D7-4BDD-B69F-7F3697298924",
+      "url": "/deals/ACDDD3EB-46D7-4BDD-B69F-7F3697298924",
+      "pageUrl": "https://funding.tech.eu/deals/ACDDD3EB-46D7-4BDD-B69F-7F3697298924",
+      "date": "2025-06-13",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 13029882,
+      "amountEurStored": 13042957,
+      "amountNative": 15000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1512,
+       "asOf": "2025-06-13",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "9F82D7DE-6EE8-4693-B00B-02B314D832C4",
+       "name": "Founteyn",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/founteyn-9f82d7de",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Foodtech"
+       ]
+      },
+      "investors": [],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "AEFCB438-75ED-4303-AC4B-7617342B85AE",
+      "url": "/deals/AEFCB438-75ED-4303-AC4B-7617342B85AE",
+      "pageUrl": "https://funding.tech.eu/deals/AEFCB438-75ED-4303-AC4B-7617342B85AE",
+      "date": "2025-06-09",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8000000,
+      "amountEurStored": 8000000,
+      "amountNative": 8000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "166D1BD5-AFC8-4579-BF76-CF01E5D21553",
+       "name": "Altura",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/altura-166d1bd5",
+       "city": "Utrecht",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Perry Oostdam",
+       "Octopus Ventures",
+       "Pawel Smoczyk",
+       "Fortino Capital",
+       "Curiosity VC"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C8374591-A826-4493-9CFD-E57751D58B68",
+      "url": "/deals/C8374591-A826-4493-9CFD-E57751D58B68",
+      "pageUrl": "https://funding.tech.eu/deals/C8374591-A826-4493-9CFD-E57751D58B68",
+      "date": "2025-05-13",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 7000000,
+      "amountEurStored": 7000000,
+      "amountNative": 7000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A59D6031-10FE-44FA-8987-332E021038C8",
+       "name": "Mx3D",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/mx3d-a59d6031",
+       "city": "Amsterdam",
+       "founded": 2014,
+       "sectors": [
+        "Media"
+       ]
+      },
+      "investors": [
+       "EDF Pulse Ventures"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "2DBC1EB5-519F-4247-82E5-75E9797B3BA8",
+      "url": "/deals/2DBC1EB5-519F-4247-82E5-75E9797B3BA8",
+      "pageUrl": "https://funding.tech.eu/deals/2DBC1EB5-519F-4247-82E5-75E9797B3BA8",
+      "date": "2025-05-06",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 19426049,
+      "amountEurStored": 19399155,
+      "amountNative": 22000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1325,
+       "asOf": "2025-05-06",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "E1611409-FA12-4812-9DC1-5BAFFE3CC963",
+       "name": "AppSignal",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/appsignal-e1611409",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Elsewhere Partners"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "3710CBBF-46AC-44AF-9885-0E30D8275A90",
+      "url": "/deals/3710CBBF-46AC-44AF-9885-0E30D8275A90",
+      "pageUrl": "https://funding.tech.eu/deals/3710CBBF-46AC-44AF-9885-0E30D8275A90",
+      "date": "2025-03-12",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 20000000,
+      "amountEurStored": 20000000,
+      "amountNative": 20000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "C2DC0391-FF4B-45EB-AD24-1FD8BF8EB820",
+       "name": "Thorizon",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/thorizon-c2dc0391",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "Dutch National Promotional Institution",
+       "InvestEU",
+       "PDENH",
+       "Impuls Zeeland",
+       "Positron Ventures",
+       "Invest-NL"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "1FD9E606-6474-4064-AAB9-CCE767FBEBD7",
+      "url": "/deals/1FD9E606-6474-4064-AAB9-CCE767FBEBD7",
+      "pageUrl": "https://funding.tech.eu/deals/1FD9E606-6474-4064-AAB9-CCE767FBEBD7",
+      "date": "2025-03-04",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 20000000,
+      "amountEurStored": 20000000,
+      "amountNative": 20000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "DFBE4368-8CD8-44DA-BA46-CCD2FA23EC6A",
+       "name": "QuantWare",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/quantware-dfbe4368",
+       "city": "Delft",
+       "founded": null,
+       "sectors": [
+        "Deeptech"
+       ]
+      },
+      "investors": [
+       "QDNL Participations",
+       "Invest-NL",
+       "FORWARD.one",
+       "Innovation Quarter",
+       "Job van der Voort",
+       "Graduate Entrepreneur Fund"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "A3F4CF2F-4530-4DA2-9C01-9F056EE4E657",
+      "url": "/deals/A3F4CF2F-4530-4DA2-9C01-9F056EE4E657",
+      "pageUrl": "https://funding.tech.eu/deals/A3F4CF2F-4530-4DA2-9C01-9F056EE4E657",
+      "date": "2025-02-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 32000000,
+      "amountEurStored": 32000000,
+      "amountNative": 32000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "C6E80F25-07FD-47D5-8AF7-4159D226BA3C",
+       "name": "Vivici",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/vivici-c6e80f25",
+       "city": "Delft",
+       "founded": null,
+       "sectors": [
+        "Foodtech"
+       ]
+      },
+      "investors": [
+       "InnovationQuarter",
+       "Invest-NL",
+       "APG"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "4E6FC2D7-219B-4EF5-B89F-4903C9D0CFF0",
+      "url": "/deals/4E6FC2D7-219B-4EF5-B89F-4903C9D0CFF0",
+      "pageUrl": "https://funding.tech.eu/deals/4E6FC2D7-219B-4EF5-B89F-4903C9D0CFF0",
+      "date": "2025-01-16",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 12655763,
+      "amountEurStored": 12643024,
+      "amountNative": 13000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0272,
+       "asOf": "2025-01-16",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5A3FFE86-DA5A-4F02-8517-E6EC849D67D4",
+       "name": "Workwize",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/workwize-5a3ffe86",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Klass Capital"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "DBF3AE21-9001-4F46-B4DA-50090C132125",
+      "url": "/deals/DBF3AE21-9001-4F46-B4DA-50090C132125",
+      "pageUrl": "https://funding.tech.eu/deals/DBF3AE21-9001-4F46-B4DA-50090C132125",
+      "date": "2024-12-10",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 11500000,
+      "amountEurStored": 11500000,
+      "amountNative": 11500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "08104D95-DBA3-42F2-B07B-2F8CC452A73B",
+       "name": "Next Sense",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/next-sense-08104d95",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "ABP",
+       "SHAPE Capital",
+       "ETF Partners",
+       "Timeless Investments",
+       "Edge"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "ACE92746-5580-448F-A201-66187C8B679E",
+      "url": "/deals/ACE92746-5580-448F-A201-66187C8B679E",
+      "pageUrl": "https://funding.tech.eu/deals/ACE92746-5580-448F-A201-66187C8B679E",
+      "date": "2024-12-10",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8000000,
+      "amountEurStored": 8000000,
+      "amountNative": 8000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "9918D8C7-B353-4FCD-80F2-4D6D8AC75A7D",
+       "name": "Orbisk",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/orbisk-9918d8c7",
+       "city": "Utrecht",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Brabant Development Agency (BOM)",
+       "Kost Capital",
+       "DOEN Participaties",
+       "Peakbridge",
+       "Regeneration.VC",
+       "EIT Food’s AgriFoodInvest"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "468973F3-C125-4F6A-B194-98DD87067569",
+      "url": "/deals/468973F3-C125-4F6A-B194-98DD87067569",
+      "pageUrl": "https://funding.tech.eu/deals/468973F3-C125-4F6A-B194-98DD87067569",
+      "date": "2024-11-14",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10000000,
+      "amountEurStored": 10000000,
+      "amountNative": 10000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5C298136-5073-4BEF-8EFA-3ABC93D62595",
+       "name": "C2CA",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/c2ca-5c298136",
+       "city": "Rotterdam",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Chrysalix Venture Capital",
+       "Titan Cement",
+       "InnovationQuarter’s Energy Transition Fund Rotterdam",
+       "ADR Technology",
+       "Delft Enterprises",
+       "Taaleri Bioindustry",
+       "Cimsa Building Materials",
+       "PI-Impact",
+       "GBN Holdings"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "014A58DF-A78D-40B5-9291-0F1BF2458AD7",
+      "url": "/deals/014A58DF-A78D-40B5-9291-0F1BF2458AD7",
+      "pageUrl": "https://funding.tech.eu/deals/014A58DF-A78D-40B5-9291-0F1BF2458AD7",
+      "date": "2024-10-17",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 11000000,
+      "amountEurStored": 11000000,
+      "amountNative": 11000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "BD281B9D-C6BE-4C9A-BAFA-53D71B999979",
+       "name": "RIFT",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/rift-bd281b9d",
+       "city": "Eindhoven",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "PGGM",
+       "Invest-NL",
+       "Oost NL"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "8112F864-80D2-477A-8E6C-6006A439425F",
+      "url": "/deals/8112F864-80D2-477A-8E6C-6006A439425F",
+      "pageUrl": "https://funding.tech.eu/deals/8112F864-80D2-477A-8E6C-6006A439425F",
+      "date": "2024-10-15",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 20000000,
+      "amountEurStored": 20000000,
+      "amountNative": 20000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "7BDD9FF4-A427-40A7-B676-264F29CD6405",
+       "name": "Tebi",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/tebi-7bdd9ff4",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Index Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "DA463190-A9DC-4AA9-95BC-E1735EDD9C9C",
+      "url": "/deals/DA463190-A9DC-4AA9-95BC-E1735EDD9C9C",
+      "pageUrl": "https://funding.tech.eu/deals/DA463190-A9DC-4AA9-95BC-E1735EDD9C9C",
+      "date": "2024-09-12",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 30000000,
+      "amountEurStored": 30000000,
+      "amountNative": 30000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A287C0E7-CC17-4CFB-9F2B-C543E9612832",
+       "name": "Battolyser Systems",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/battolyser-systems-a287c0e7",
+       "city": "Schiedam",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "Innovation Industries",
+       "Global Cleantech Capital (GCC)",
+       "Invest-NL"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "7D218618-C692-433D-B968-A6400BEB7842",
+      "url": "/deals/7D218618-C692-433D-B968-A6400BEB7842",
+      "pageUrl": "https://funding.tech.eu/deals/7D218618-C692-433D-B968-A6400BEB7842",
+      "date": "2024-09-03",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15300000,
+      "amountEurStored": 15300000,
+      "amountNative": 15300000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "903C63AC-F091-4A62-B126-B186527AB733",
+       "name": "Carbyon",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/carbyon-903c63ac",
+       "city": "Eindhoven",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Omnes Capital",
+       "Global Cleantech Capital (GCC)",
+       "Lowercarbon Capital",
+       "Siemens Financial Services",
+       "Invest-NL",
+       "Innovation Industries",
+       "Brabant Development Agency"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "BCA70924-5979-4B5B-A1E8-FF5EB996DBB8",
+      "url": "/deals/BCA70924-5979-4B5B-A1E8-FF5EB996DBB8",
+      "pageUrl": "https://funding.tech.eu/deals/BCA70924-5979-4B5B-A1E8-FF5EB996DBB8",
+      "date": "2024-08-14",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 13612851,
+      "amountEurStored": 13620749,
+      "amountNative": 15000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1019,
+       "asOf": "2024-08-14",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "525A1EF8-5C07-4EDC-B9EC-BB326B16FD76",
+       "name": "Sling Money",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/sling-money-525a1ef8",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "Ribbit Capital",
+       "Union Square Ventures",
+       "Slow Ventures"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "ED38B30B-E9EA-460B-8462-3F199597A8AB",
+      "url": "/deals/ED38B30B-E9EA-460B-8462-3F199597A8AB",
+      "pageUrl": "https://funding.tech.eu/deals/ED38B30B-E9EA-460B-8462-3F199597A8AB",
+      "date": "2024-08-08",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6500000,
+      "amountEurStored": 6500000,
+      "amountNative": 6500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "587A8CEA-3AFC-4793-9F51-7DA9253403C8",
+       "name": "VSParticle",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/vsparticle-587a8cea",
+       "city": "Delft",
+       "founded": null,
+       "sectors": [
+        "Semiconductors"
+       ]
+      },
+      "investors": [
+       "NordicNinja VC",
+       "Plural"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C47DFC64-4100-4BD5-B1D3-71F41EC075D3",
+      "url": "/deals/C47DFC64-4100-4BD5-B1D3-71F41EC075D3",
+      "pageUrl": "https://funding.tech.eu/deals/C47DFC64-4100-4BD5-B1D3-71F41EC075D3",
+      "date": "2024-07-09",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 9247272,
+      "amountEurStored": 9250805,
+      "amountNative": 10000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0814,
+       "asOf": "2024-07-09",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "61645FDA-B59A-4EB1-9EA4-7F0A3D70C196",
+       "name": "Scaler",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/scaler-61645fda",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Plural"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "45DA0C5C-1E3A-4000-B6AB-CA9C284B53E3",
+      "url": "/deals/45DA0C5C-1E3A-4000-B6AB-CA9C284B53E3",
+      "pageUrl": "https://funding.tech.eu/deals/45DA0C5C-1E3A-4000-B6AB-CA9C284B53E3",
+      "date": "2024-06-20",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 24255994,
+      "amountEurStored": 24222910,
+      "amountNative": 26000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0719,
+       "asOf": "2024-06-20",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "1FA15C33-CD0A-498D-AB4A-F9B724C7DB48",
+       "name": "Qblox",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/qblox-1fa15c33",
+       "city": "Delft",
+       "founded": null,
+       "sectors": [
+        "Deeptech"
+       ]
+      },
+      "investors": [
+       "Quantonation",
+       "European Innovation Council (EIC)",
+       "QDNL",
+       "The Invest-NL Deep Tech Fund"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "3AE6A71A-FD99-4BFD-B918-33AB5AF09340",
+      "url": "/deals/3AE6A71A-FD99-4BFD-B918-33AB5AF09340",
+      "pageUrl": "https://funding.tech.eu/deals/3AE6A71A-FD99-4BFD-B918-33AB5AF09340",
+      "date": "2024-05-24",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6000000,
+      "amountEurStored": 6000000,
+      "amountNative": 6000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "C4A33222-458C-4985-AE69-BF932EB671BE",
+       "name": "Methaplanet",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/methaplanet-c4a33222",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "EIT InnoEnergy",
+       "Pensioenfonds ABP"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "927FFD7A-9A4B-4006-9CD2-48726E4AD14F",
+      "url": "/deals/927FFD7A-9A4B-4006-9CD2-48726E4AD14F",
+      "pageUrl": "https://funding.tech.eu/deals/927FFD7A-9A4B-4006-9CD2-48726E4AD14F",
+      "date": "2024-04-30",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5200000,
+      "amountEurStored": 5200000,
+      "amountNative": 5200000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "99A9BDF1-A837-404F-B9EC-B197941CCAE3",
+       "name": "Wakuli",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/wakuli-99a9bdf1",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Foodtech"
+       ]
+      },
+      "investors": [
+       "Arnoud Aalbersberg",
+       "ABN AMRO Sustainable Impact Fund",
+       "Rabobank",
+       "Icecat Capital",
+       "Rubio"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "935A2952-969E-4D5C-AE52-8BF8C248E2BD",
+      "url": "/deals/935A2952-969E-4D5C-AE52-8BF8C248E2BD",
+      "pageUrl": "https://funding.tech.eu/deals/935A2952-969E-4D5C-AE52-8BF8C248E2BD",
+      "date": "2024-04-24",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5200000,
+      "amountEurStored": 5200000,
+      "amountNative": 5200000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "30A66AB0-E77C-4B9F-A981-13E49E160064",
+       "name": "Meridia",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/meridia-30a66ab0",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Agritech"
+       ]
+      },
+      "investors": [
+       "Sabi Fund",
+       "Cerigo Investments",
+       "Regeneration.VC",
+       "Edaphon",
+       "Intercontinental Exchange",
+       "Cerulean",
+       "Sagana"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "717CA260-05C6-4162-98C3-DC1EFB301300",
+      "url": "/deals/717CA260-05C6-4162-98C3-DC1EFB301300",
+      "pageUrl": "https://funding.tech.eu/deals/717CA260-05C6-4162-98C3-DC1EFB301300",
+      "date": "2024-04-22",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "03B64E2D-70F9-44A2-A489-A79CE7DF0AAB",
+       "name": "Alleo (YourCampus)",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/alleo-yourcampus-03b64e2d",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "HRtech"
+       ]
+      },
+      "investors": [
+       "ROM InWest",
+       "Mediahuis Ventures",
+       "Dutch Founders Fund",
+       "Newion"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "1F21AC2A-A62D-4F98-BAE4-00FAF8E109B8",
+      "url": "/deals/1F21AC2A-A62D-4F98-BAE4-00FAF8E109B8",
+      "pageUrl": "https://funding.tech.eu/deals/1F21AC2A-A62D-4F98-BAE4-00FAF8E109B8",
+      "date": "2024-03-19",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15000000,
+      "amountEurStored": 15000000,
+      "amountNative": 15000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "87BE5DEE-A630-46F7-9405-C1CDD0F11F0A",
+       "name": "Innatera Nanosystems",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/innatera-nanosystems-87be5dee",
+       "city": "Delft",
+       "founded": 2018,
+       "sectors": [
+        "Semiconductors"
+       ]
+      },
+      "investors": [
+       "The Invest-NL Deep Tech Fund",
+       "Delft Enterprises",
+       "EIC Fund",
+       "Matterwave Ventures",
+       "MIG Capital"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C4CFF1AA-141E-453E-9840-E9770F758E1B",
+      "url": "/deals/C4CFF1AA-141E-453E-9840-E9770F758E1B",
+      "pageUrl": "https://funding.tech.eu/deals/C4CFF1AA-141E-453E-9840-E9770F758E1B",
+      "date": "2024-03-14",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 9100000,
+      "amountEurStored": 9100000,
+      "amountNative": 9100000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "549D01B4-579C-443D-A463-B1A6CAE09671",
+       "name": "D2X Group",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/d2x-group-549d01b4",
+       "city": "Amsterdam",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "Point72 Ventures"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "695E9BC5-D9FA-4297-ADBC-C740D1A6AD36",
+      "url": "/deals/695E9BC5-D9FA-4297-ADBC-C740D1A6AD36",
+      "pageUrl": "https://funding.tech.eu/deals/695E9BC5-D9FA-4297-ADBC-C740D1A6AD36",
+      "date": "2024-01-16",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "52C2849B-260C-49BE-9AF7-D6C3AA0FE235",
+       "name": "QDI Systems",
+       "country": "Netherlands",
+       "pageUrl": "https://funding.tech.eu/companies/qdi-systems-52c2849b",
+       "city": "Groningen",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Maki.vc",
+       "Carduso Capital",
+       "Northern Netherlands Investment Agency (NOM)",
+       "Rug Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     }
+    ],
+    "nextCursor": null,
+    "count": 38,
+    "appliedFilters": {
+     "country": "Netherlands",
+     "stage": "Series A",
+     "minAmountEur": 5000000,
+     "from": "2024-01-01",
+     "to": "2025-12-31"
+    },
+    "source": "Tech.eu Funding Explorer",
+    "methodology": "https://funding.tech.eu/methodology",
+    "incrementalSync": "https://funding.tech.eu/api/v1/changes"
+   }
+  }
+ ]
+}

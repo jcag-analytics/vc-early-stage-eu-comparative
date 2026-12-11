@@ -1,0 +1,1680 @@
+{
+ "base_url": "https://funding.tech.eu/api/v1/rounds?country=France&stage=Seed&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100",
+ "pages": [
+  {
+   "url": "https://funding.tech.eu/api/v1/rounds?country=France&stage=Seed&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100",
+   "accessed": "2026-12-11T09:06:24Z",
+   "response": {
+    "data": [
+     {
+      "id": "CFA2CB1F-31B9-420D-B46C-FA9E93044DB2",
+      "url": "/deals/CFA2CB1F-31B9-420D-B46C-FA9E93044DB2",
+      "pageUrl": "https://funding.tech.eu/deals/CFA2CB1F-31B9-420D-B46C-FA9E93044DB2",
+      "date": "2025-12-19",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 14000000,
+      "amountEurStored": 14000000,
+      "amountNative": 14000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "3DF9A1BD-3B92-45DD-B2C4-841B750E8E4F",
+       "name": "Arcads.ai",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/arcads-ai-3df9a1bd",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Eurazeo",
+       "Alpha Intelligence Capital",
+       "Sequoia"
+      ],
+      "source": {
+       "domain": "maddyness.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "F1B21509-ECC4-42D2-9ABE-71073FFD54E8",
+      "url": "/deals/F1B21509-ECC4-42D2-9ABE-71073FFD54E8",
+      "pageUrl": "https://funding.tech.eu/deals/F1B21509-ECC4-42D2-9ABE-71073FFD54E8",
+      "date": "2025-12-17",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 7251322,
+      "amountEurStored": 7248076,
+      "amountNative": 8500000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1722,
+       "asOf": "2025-12-17",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "F6804532-8AB9-4FB1-A392-A5AB54F9DC63",
+       "name": "Lucis",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/lucis-f6804532",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "North South Ventures",
+       "Motier Ventures",
+       "Kima Ventures",
+       "Y Combinator",
+       "Circle.Co",
+       "General Catalyst"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "8CB635F4-7A09-4BCF-A04A-AEF0E6686571",
+      "url": "/deals/8CB635F4-7A09-4BCF-A04A-AEF0E6686571",
+      "pageUrl": "https://funding.tech.eu/deals/8CB635F4-7A09-4BCF-A04A-AEF0E6686571",
+      "date": "2025-12-04",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 60003429,
+      "amountEurStored": 59950087,
+      "amountNative": 70000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1666,
+       "asOf": "2025-12-04",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "D9275CA6-3640-41DD-8F9C-5ED9EE978675",
+       "name": "Gradium",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/gradium-d9275ca6",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "AI"
+       ]
+      },
+      "investors": [
+       "Xavier Niel",
+       "Eurazeo",
+       "Eric Schmidt",
+       "Amplify Partners",
+       "DST Global Partners",
+       "Rodolphe Saadé",
+       "FirstMark Capital",
+       "Korelya Capital"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "D8323BDB-19E2-4AF1-AAD4-1AAB92B0D48E",
+      "url": "/deals/D8323BDB-19E2-4AF1-AAD4-1AAB92B0D48E",
+      "pageUrl": "https://funding.tech.eu/deals/D8323BDB-19E2-4AF1-AAD4-1AAB92B0D48E",
+      "date": "2025-11-21",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 16000000,
+      "amountEurStored": 16000000,
+      "amountNative": 16000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "E59FBA72-BE93-4BD3-A1EC-F695316A3881",
+       "name": "NcodiN",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/ncodin-e59fba72",
+       "city": "Palaiseau",
+       "founded": null,
+       "sectors": [
+        "Semiconductors"
+       ]
+      },
+      "investors": [
+       "MIG Capital AG",
+       "Maverick Silicon",
+       "Earlybird",
+       "Verve Ventures",
+       "PhotonVentures",
+       "Ovni Capital",
+       "Elaia"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "54CA708B-EC64-4C74-90B2-DC40B828DB4C",
+      "url": "/deals/54CA708B-EC64-4C74-90B2-DC40B828DB4C",
+      "pageUrl": "https://funding.tech.eu/deals/54CA708B-EC64-4C74-90B2-DC40B828DB4C",
+      "date": "2025-11-05",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 8701706,
+      "amountEurStored": 8708548,
+      "amountNative": 10000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1492,
+       "asOf": "2025-11-05",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "99C41518-B26C-4557-93EB-9D32AC0385F4",
+       "name": "Tsuga",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/tsuga-99c41518",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Singular",
+       "Jonathan Benhamou",
+       "General Catalyst",
+       "Philippe Corrot",
+       "Charles Gorintin",
+       "Amjad Masad",
+       "Olivier Bonnet"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "FFE9F408-EB6B-4954-9392-4CD3060ADE18",
+      "url": "/deals/FFE9F408-EB6B-4954-9392-4CD3060ADE18",
+      "pageUrl": "https://funding.tech.eu/deals/FFE9F408-EB6B-4954-9392-4CD3060ADE18",
+      "date": "2025-10-31",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 8655011,
+      "amountEurStored": 8677851,
+      "amountNative": 10000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1554,
+       "asOf": "2025-10-31",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "1CFBBF05-4592-400C-83D6-152224C63A0B",
+       "name": "Altrove",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/altrove-1cfbbf05",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Emblem",
+       "Contrarian Ventures",
+       "Alven",
+       "Bpifrance’s Digital Venture fund"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C6F93BAA-BC90-40AE-ACDD-CAF71F869B68",
+      "url": "/deals/C6F93BAA-BC90-40AE-ACDD-CAF71F869B68",
+      "pageUrl": "https://funding.tech.eu/deals/C6F93BAA-BC90-40AE-ACDD-CAF71F869B68",
+      "date": "2025-10-31",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 10386014,
+      "amountEurStored": 10377481,
+      "amountNative": 12000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1554,
+       "asOf": "2025-10-31",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A24D0753-4E7D-4A87-BE7E-E457A171CC5A",
+       "name": "The Mobile-First Company",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/the-mobile-first-company-a24d0753",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Base10 Partners",
+       "Lightspeed Venture Partners"
+      ],
+      "source": {
+       "domain": "techfundingnews.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "CCF2979A-BDA2-4F65-A56E-E63434650710",
+      "url": "/deals/CCF2979A-BDA2-4F65-A56E-E63434650710",
+      "pageUrl": "https://funding.tech.eu/deals/CCF2979A-BDA2-4F65-A56E-E63434650710",
+      "date": "2025-10-17",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 13000000,
+      "amountEurStored": 13000000,
+      "amountNative": 13000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "40B5FBEC-ED2D-4597-966D-906AE6F2D2CD",
+       "name": "Probabl",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/probabl-40b5fbec",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Serena",
+       "Capital Fund Management"
+      ],
+      "source": {
+       "domain": "maddyness.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "DB57D853-7B5F-4400-87CC-B17E34F80847",
+      "url": "/deals/DB57D853-7B5F-4400-87CC-B17E34F80847",
+      "pageUrl": "https://funding.tech.eu/deals/DB57D853-7B5F-4400-87CC-B17E34F80847",
+      "date": "2025-09-19",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5500000,
+      "amountEurStored": 5500000,
+      "amountNative": 5500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "B4C6921C-C0FF-4A88-9964-F3598B735372",
+       "name": "Juisci",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/juisci-b4c6921c",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Bpifrance",
+       "Ring Capital",
+       "Big Pi Ventures"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "283A4391-F203-42D2-B760-535F960A0703",
+      "url": "/deals/283A4391-F203-42D2-B760-535F960A0703",
+      "pageUrl": "https://funding.tech.eu/deals/283A4391-F203-42D2-B760-535F960A0703",
+      "date": "2025-09-04",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 6010131,
+      "amountEurStored": 6004460,
+      "amountNative": 7000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1647,
+       "asOf": "2025-09-04",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "863C9D03-D487-4627-AEB7-679BCD2E5C0E",
+       "name": "ArcaScience",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/arcascience-863c9d03",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "AKKA Technologies",
+       "Plug&Play Ventures",
+       "Pléiade Venture",
+       "The Moon Venture",
+       "Bpifrance"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "7578C55C-FD1E-4D43-87FA-90E370C2F0DC",
+      "url": "/deals/7578C55C-FD1E-4D43-87FA-90E370C2F0DC",
+      "pageUrl": "https://funding.tech.eu/deals/7578C55C-FD1E-4D43-87FA-90E370C2F0DC",
+      "date": "2025-07-08",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 22188087,
+      "amountEurStored": 22182427,
+      "amountNative": 26000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1718,
+       "asOf": "2025-07-08",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "503C1935-D718-40FE-A797-2527C85F21FD",
+       "name": "Arago",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/arago-503c1935",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Deeptech"
+       ]
+      },
+      "investors": [
+       "Generative IQ",
+       "Thomas WOLF",
+       "C4 Ventures",
+       "Jack Abraham",
+       "Protagonist",
+       "Earlybird",
+       "Bertrand Serlet",
+       "Christophe Frey",
+       "Olivier Pomel",
+       "Visionaries Tomorrow"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "64913863-47A8-451F-8821-07B56A6B63B1",
+      "url": "/deals/64913863-47A8-451F-8821-07B56A6B63B1",
+      "pageUrl": "https://funding.tech.eu/deals/64913863-47A8-451F-8821-07B56A6B63B1",
+      "date": "2025-07-01",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 88907705,
+      "amountEurStored": 89098804,
+      "amountNative": 105000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.181,
+       "asOf": "2025-07-01",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "22C316B0-E30B-4069-AA55-3B0B48457E66",
+       "name": "Genesis AI",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/genesis-ai-22c316b0",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Robotics"
+       ]
+      },
+      "investors": [
+       "Bpifrance",
+       "HongShan Capital Group (HSG)",
+       "Khosla Ventures",
+       "Xavier Niel",
+       "Eclipse",
+       "Eric Schmidt"
+      ],
+      "source": {
+       "domain": "webrazzi.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "9ED5AF54-4F4D-4D46-A958-C30D54A588C7",
+      "url": "/deals/9ED5AF54-4F4D-4D46-A958-C30D54A588C7",
+      "pageUrl": "https://funding.tech.eu/deals/9ED5AF54-4F4D-4D46-A958-C30D54A588C7",
+      "date": "2025-06-30",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 7337884,
+      "amountEurStored": 7339067,
+      "amountNative": 8600000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.172,
+       "asOf": "2025-06-30",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "C0B6C9A6-054D-4DF6-9EEC-DEA90842ED53",
+       "name": "Bonx",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/bonx-c0b6c9a6",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Kima Ventures",
+       "9900 Capital",
+       "OSS Ventures",
+       "Purple",
+       "Dynamo Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "BC78EB12-E051-45E5-8867-137F934EFED8",
+      "url": "/deals/BC78EB12-E051-45E5-8867-137F934EFED8",
+      "pageUrl": "https://funding.tech.eu/deals/BC78EB12-E051-45E5-8867-137F934EFED8",
+      "date": "2025-06-26",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 6840530,
+      "amountEurStored": 6838600,
+      "amountNative": 8000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1695,
+       "asOf": "2025-06-26",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "D5232003-9904-4E02-B8F9-CFCD90863881",
+       "name": "DejaBlue",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/dejablue-d5232003",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Zeno Ventures",
+       "Redalpine",
+       "Bpifrance"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "1DCBA2CA-534A-42E3-90B2-1FDC89D391A3",
+      "url": "/deals/1DCBA2CA-534A-42E3-90B2-1FDC89D391A3",
+      "pageUrl": "https://funding.tech.eu/deals/1DCBA2CA-534A-42E3-90B2-1FDC89D391A3",
+      "date": "2025-06-26",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 7500000,
+      "amountEurStored": 7500000,
+      "amountNative": 7500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "6C465141-1182-48E2-A9CD-0DE3BAC96FC8",
+       "name": "PoliCloud",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/policloud-6c465141",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Cloud"
+       ]
+      },
+      "investors": [
+       "OneRagtime",
+       "MI8 Limited",
+       "Global Ventures",
+       "Inria"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "1F5BC4FC-E1DB-4571-8C50-8923CD381337",
+      "url": "/deals/1F5BC4FC-E1DB-4571-8C50-8923CD381337",
+      "pageUrl": "https://funding.tech.eu/deals/1F5BC4FC-E1DB-4571-8C50-8923CD381337",
+      "date": "2025-06-24",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 8000000,
+      "amountEurStored": 8000000,
+      "amountNative": 8000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "CF353746-EC3D-4D7C-8666-D6DF1DB3B876",
+       "name": "Skarlett",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/skarlett-cf353746",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "115K",
+       "Raise Seed For Good",
+       "Alven"
+      ],
+      "source": {
+       "domain": "finextra.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "83A9D0A4-3620-4F5F-A8F3-38658E9B20C9",
+      "url": "/deals/83A9D0A4-3620-4F5F-A8F3-38658E9B20C9",
+      "pageUrl": "https://funding.tech.eu/deals/83A9D0A4-3620-4F5F-A8F3-38658E9B20C9",
+      "date": "2025-06-18",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5213764,
+      "amountEurStored": 5221137,
+      "amountNative": 6000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1508,
+       "asOf": "2025-06-18",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "BE4DD148-4F7B-417C-83C8-FD1F11B970EB",
+       "name": "DESKi",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/deski-be4dd148",
+       "city": "Bordeaux",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Racine2 fund",
+       "Épopée Gestion",
+       "Good Only Ventures",
+       "Naco",
+       "Better Angle",
+       "BNP Paribas Développement"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "65A34816-EB36-4D86-A722-046ABFA92B86",
+      "url": "/deals/65A34816-EB36-4D86-A722-046ABFA92B86",
+      "pageUrl": "https://funding.tech.eu/deals/65A34816-EB36-4D86-A722-046ABFA92B86",
+      "date": "2025-06-05",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 7878841,
+      "amountEurStored": 7876214,
+      "amountNative": 9000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1423,
+       "asOf": "2025-06-05",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "69798AEA-B15A-42E9-9CC7-BC19E94F44C3",
+       "name": "Thunder Code",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/thunder-code-69798aea",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Quentin de Metz",
+       "Sebastien Leang",
+       "Janngo.africa",
+       "Karim Beguir",
+       "Titan Seed Fund",
+       "MEDIN Fund Management",
+       "Roxanne Varza",
+       "Guillaume Amblard",
+       "Silicon Badia"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "FB9DE051-51CC-46BE-8715-7E187213DB81",
+      "url": "/deals/FB9DE051-51CC-46BE-8715-7E187213DB81",
+      "pageUrl": "https://funding.tech.eu/deals/FB9DE051-51CC-46BE-8715-7E187213DB81",
+      "date": "2025-05-22",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "12C7FA07-DF80-4567-A933-E10AD6C1875A",
+       "name": "Tilt Energy",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/tilt-energy-12c7fa07",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "AFI Ventures",
+       "Founders Future",
+       "Daphni"
+      ],
+      "source": {
+       "domain": "maddyness.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "9666098D-6F80-4F32-9632-71F51B9011E1",
+      "url": "/deals/9666098D-6F80-4F32-9632-71F51B9011E1",
+      "pageUrl": "https://funding.tech.eu/deals/9666098D-6F80-4F32-9632-71F51B9011E1",
+      "date": "2025-05-15",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "99145716-5E34-4A3C-9EA6-3E24B38D1718",
+       "name": "Riverse",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/riverse-99145716",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Alven and Racine²",
+       "SpeedInvest",
+       "KFund"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "407DE4F5-5CF1-47BE-B079-3869B41D4496",
+      "url": "/deals/407DE4F5-5CF1-47BE-B079-3869B41D4496",
+      "pageUrl": "https://funding.tech.eu/deals/407DE4F5-5CF1-47BE-B079-3869B41D4496",
+      "date": "2025-04-07",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 8100000,
+      "amountEurStored": 8100000,
+      "amountNative": 8100000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "53EA0333-D765-4215-BB31-FF26923E486A",
+       "name": "pyannoteAI",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/pyannoteai-53ea0333",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "AI"
+       ]
+      },
+      "investors": [
+       "Crane Venture Partners",
+       "Alexis Conneau",
+       "Serena",
+       "Julien Chaumond"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "723D9C9D-50D3-475C-94F9-756962AAA848",
+      "url": "/deals/723D9C9D-50D3-475C-94F9-756962AAA848",
+      "pageUrl": "https://funding.tech.eu/deals/723D9C9D-50D3-475C-94F9-756962AAA848",
+      "date": "2025-04-03",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5900000,
+      "amountEurStored": 5900000,
+      "amountNative": 5900000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "20B775EB-F928-45B4-85E7-FD8E3B550991",
+       "name": "GRACE",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/grace-20b775eb",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "Speedinvest",
+       "Purple Ventures",
+       "Kima Ventures",
+       "FinTech Collective",
+       "Bpifrance",
+       "Firstminute Capital"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "25CD036A-1C8F-4347-991B-FC77901837DE",
+      "url": "/deals/25CD036A-1C8F-4347-991B-FC77901837DE",
+      "pageUrl": "https://funding.tech.eu/deals/25CD036A-1C8F-4347-991B-FC77901837DE",
+      "date": "2025-01-16",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 9735202,
+      "amountEurStored": 9717049,
+      "amountNative": 10000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0272,
+       "asOf": "2025-01-16",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "6288CCD6-61E4-44BC-B53D-B2E08700BBF8",
+       "name": "Hyperline",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/hyperline-6288ccd6",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Index Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "F50281E9-2A71-49A0-8C06-D776A3E9F7DA",
+      "url": "/deals/F50281E9-2A71-49A0-8C06-D776A3E9F7DA",
+      "pageUrl": "https://funding.tech.eu/deals/F50281E9-2A71-49A0-8C06-D776A3E9F7DA",
+      "date": "2024-12-03",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 11000000,
+      "amountEurStored": 11000000,
+      "amountNative": 11000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "4F299AF2-429B-425F-8F59-0069F425C66A",
+       "name": "Orakl Oncology",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/orakl-oncology-4f299af2",
+       "city": "Villejuif",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Grand Prix i-Lab",
+       "Bpifrance",
+       "Singular"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "7684A953-A405-40C1-9B1E-239A3D53AB71",
+      "url": "/deals/7684A953-A405-40C1-9B1E-239A3D53AB71",
+      "pageUrl": "https://funding.tech.eu/deals/7684A953-A405-40C1-9B1E-239A3D53AB71",
+      "date": "2024-12-03",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 9512938,
+      "amountEurStored": 9524200,
+      "amountNative": 10000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0512,
+       "asOf": "2024-12-03",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A2C07A20-5DB7-431D-BA97-C05DF610423F",
+       "name": "Pathway",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/pathway-a2c07a20",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Inovo",
+       "Id4 ventures",
+       "TQ Ventures",
+       "Market One Capital",
+       "Kadmos Capital"
+      ],
+      "source": {
+       "domain": "startupsmagazine.co.uk",
+       "tier": "unknown"
+      },
+      "confidence": "low"
+     },
+     {
+      "id": "921E8637-C745-4576-BA51-885D7F3E2CC4",
+      "url": "/deals/921E8637-C745-4576-BA51-885D7F3E2CC4",
+      "pageUrl": "https://funding.tech.eu/deals/921E8637-C745-4576-BA51-885D7F3E2CC4",
+      "date": "2024-11-29",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 13000000,
+      "amountEurStored": 13000000,
+      "amountNative": 13000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "8A76788F-8C0B-44A8-BB3A-488F354FBF44",
+       "name": "Raidium",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/raidium-8a76788f",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Kurma Partners",
+       "Newfund",
+       "Founders Future",
+       "Galion.exe",
+       "European Innovation Council (EIC) Fund"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "2242571E-A4F8-4F6E-9649-4118CFAE02FD",
+      "url": "/deals/2242571E-A4F8-4F6E-9649-4118CFAE02FD",
+      "pageUrl": "https://funding.tech.eu/deals/2242571E-A4F8-4F6E-9649-4118CFAE02FD",
+      "date": "2024-11-26",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 6000000,
+      "amountEurStored": 6000000,
+      "amountNative": 6000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "08C00667-40FE-4612-BD17-5F42223EB949",
+       "name": "Biolevate",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/biolevate-08c00667",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "EQT Ventures"
+      ],
+      "source": {
+       "domain": "techcrunch.com",
+       "tier": "tier1"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "CCFA1A49-91B6-4AF8-B65A-D2F54E23C8C5",
+      "url": "/deals/CCFA1A49-91B6-4AF8-B65A-D2F54E23C8C5",
+      "pageUrl": "https://funding.tech.eu/deals/CCFA1A49-91B6-4AF8-B65A-D2F54E23C8C5",
+      "date": "2024-11-13",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 7526578,
+      "amountEurStored": 7570238,
+      "amountNative": 8000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0629,
+       "asOf": "2024-11-13",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "9C4131F9-CCCA-448E-8131-36FFDA94CE0D",
+       "name": "Prelude",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/prelude-9c4131f9",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Singular",
+       "Seedcamp"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "A23D39A2-F77A-4EED-B34E-5D92D34BA812",
+      "url": "/deals/A23D39A2-F77A-4EED-B34E-5D92D34BA812",
+      "pageUrl": "https://funding.tech.eu/deals/A23D39A2-F77A-4EED-B34E-5D92D34BA812",
+      "date": "2024-11-07",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A472D811-959F-4250-8E9E-7E6141A128AA",
+       "name": "Siit",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/siit-a472d811",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Seventure Partners",
+       "StageOne Ventures"
+      ],
+      "source": {
+       "domain": "maddyness.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "55B9D36E-B43F-4412-BC20-C3E89DD7968E",
+      "url": "/deals/55B9D36E-B43F-4412-BC20-C3E89DD7968E",
+      "pageUrl": "https://funding.tech.eu/deals/55B9D36E-B43F-4412-BC20-C3E89DD7968E",
+      "date": "2024-10-14",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5497022,
+      "amountEurStored": 5503375,
+      "amountNative": 6000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0915,
+       "asOf": "2024-10-14",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "178DEB07-66C8-4A42-9A92-8C1FE8DCADA0",
+       "name": "Aerleum",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/aerleum-178deb07",
+       "city": "Strasbourg",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Marble",
+       "Norrsken",
+       "High-Tech Gründerfonds (HTGF)",
+       "Bpifrance",
+       "360 Capital"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "E72446CB-FB52-4F09-B5EF-BEB0732440DA",
+      "url": "/deals/E72446CB-FB52-4F09-B5EF-BEB0732440DA",
+      "pageUrl": "https://funding.tech.eu/deals/E72446CB-FB52-4F09-B5EF-BEB0732440DA",
+      "date": "2024-10-08",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5463486,
+      "amountEurStored": 5466298,
+      "amountNative": 6000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0982,
+       "asOf": "2024-10-08",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "327477B0-9B5A-45EB-A3BB-A3867BC8B42D",
+       "name": "Revyze",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/revyze-327477b0",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Edtech"
+       ]
+      },
+      "investors": [
+       "Motier Ventures",
+       "STATION F",
+       "SpeedInvest",
+       "Nickey Skarstad",
+       "Sebastian Knusson",
+       "Moonfire Ventures",
+       "Riccardo Zacconni",
+       "Illka Paananen"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "95CB5FD4-ABAA-4132-A24A-5AA002CC2864",
+      "url": "/deals/95CB5FD4-ABAA-4132-A24A-5AA002CC2864",
+      "pageUrl": "https://funding.tech.eu/deals/95CB5FD4-ABAA-4132-A24A-5AA002CC2864",
+      "date": "2024-10-08",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "3AE070F1-A9BB-46E6-8ECF-83455BEA0377",
+       "name": "Generare",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/generare-3ae070f1",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Teampact.ventures",
+       "VIVES Partners",
+       "Galion.exe",
+       "Saras Capital",
+       "Better Angle",
+       "Synbioven"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "703DBB97-D1EA-438D-8249-B16E1A7A01B7",
+      "url": "/deals/703DBB97-D1EA-438D-8249-B16E1A7A01B7",
+      "pageUrl": "https://funding.tech.eu/deals/703DBB97-D1EA-438D-8249-B16E1A7A01B7",
+      "date": "2024-07-12",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 6200000,
+      "amountEurStored": 6200000,
+      "amountNative": 6200000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "3E0717FD-9790-46E2-88A8-939955114F49",
+       "name": "Spotlight Medical",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/spotlight-medical-3e0717fd",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Kurma Partners",
+       "Heal Capital"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "805515FE-B185-4253-9E6B-9C1C40EAF47A",
+      "url": "/deals/805515FE-B185-4253-9E6B-9C1C40EAF47A",
+      "pageUrl": "https://funding.tech.eu/deals/805515FE-B185-4253-9E6B-9C1C40EAF47A",
+      "date": "2024-06-11",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 9200000,
+      "amountEurStored": 9200000,
+      "amountNative": 9200000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "54F0C7C6-3415-45B4-959C-9A4FF194B402",
+       "name": "Zeliq",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/zeliq-54f0c7c6",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Resonance VC",
+       "Exor Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "E2FA69B8-3A1A-4D54-AC04-E998A351404E",
+      "url": "/deals/E2FA69B8-3A1A-4D54-AC04-E998A351404E",
+      "pageUrl": "https://funding.tech.eu/deals/E2FA69B8-3A1A-4D54-AC04-E998A351404E",
+      "date": "2024-06-03",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 6500000,
+      "amountEurStored": 6500000,
+      "amountNative": 6500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "B8A238C6-28C5-4244-A4FA-FA1717B7C16A",
+       "name": "BIOPHTA",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/biophta-b8a238c6",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "UI Investissement",
+       "Unither Pharmaceuticals",
+       "HTL Biotechnology",
+       "Elaia",
+       "Go Capital"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "5D76E8F8-33EC-46E4-932F-31FC6953AB34",
+      "url": "/deals/5D76E8F8-33EC-46E4-932F-31FC6953AB34",
+      "pageUrl": "https://funding.tech.eu/deals/5D76E8F8-33EC-46E4-932F-31FC6953AB34",
+      "date": "2024-04-24",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 28500000,
+      "amountEurStored": 28500000,
+      "amountNative": 28500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5790A9FC-5A41-43C0-A8D7-CD6507904995",
+       "name": "FlexAI",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/flexai-5790a9fc",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "AI"
+       ]
+      },
+      "investors": [
+       "Heartcore Capital",
+       "Elaia",
+       "Alpha Intelligence Capital",
+       "Bpifrance"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "75AE6427-ED88-4CFC-9123-0DCA74594A0A",
+      "url": "/deals/75AE6427-ED88-4CFC-9123-0DCA74594A0A",
+      "pageUrl": "https://funding.tech.eu/deals/75AE6427-ED88-4CFC-9123-0DCA74594A0A",
+      "date": "2024-04-17",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5640158,
+      "amountEurStored": 5637958,
+      "amountNative": 6000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0638,
+       "asOf": "2024-04-17",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "CED1234F-85CE-469B-B1CC-BC9743D6C4B6",
+       "name": "Dark",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/dark-ced1234f",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Space"
+       ]
+      },
+      "investors": [
+       "Long Journey Ventures",
+       "Eurazeo"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "67B641F2-31DD-4914-9F33-B0B795CB156D",
+      "url": "/deals/67B641F2-31DD-4914-9F33-B0B795CB156D",
+      "pageUrl": "https://funding.tech.eu/deals/67B641F2-31DD-4914-9F33-B0B795CB156D",
+      "date": "2024-03-25",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 6600000,
+      "amountEurStored": 6600000,
+      "amountNative": 6600000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "242BDCEF-E0C8-4ECF-BE68-9957C1878B60",
+       "name": "Firecell",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/firecell-242bdcef",
+       "city": "Nice",
+       "founded": null,
+       "sectors": [
+        "Telecom"
+       ]
+      },
+      "investors": [
+       "Matterwave Ventures",
+       "Bpifrance's Digital Venture fund",
+       "Bouygues Telecom Initiative",
+       "Ventech"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "D291CBC0-DB5C-41F0-A19E-AFBE45B31E1A",
+      "url": "/deals/D291CBC0-DB5C-41F0-A19E-AFBE45B31E1A",
+      "pageUrl": "https://funding.tech.eu/deals/D291CBC0-DB5C-41F0-A19E-AFBE45B31E1A",
+      "date": "2024-03-20",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 15000000,
+      "amountEurStored": 15000000,
+      "amountNative": 15000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "2D722361-F056-4B33-81D0-D67E465634BF",
+       "name": "Cure51",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/cure51-2d722361",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Sofinnova Partners",
+       "Life Extension Ventures",
+       "Olivier Pomel",
+       "Hitachi Ventures",
+       "Xavier Niel"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "95D7DEDD-BFAA-433B-AE31-FA5C14EC75E7",
+      "url": "/deals/95D7DEDD-BFAA-433B-AE31-FA5C14EC75E7",
+      "pageUrl": "https://funding.tech.eu/deals/95D7DEDD-BFAA-433B-AE31-FA5C14EC75E7",
+      "date": "2024-03-14",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 6407323,
+      "amountEurStored": 6397654,
+      "amountNative": 7000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0925,
+       "asOf": "2024-03-14",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "B7DA89B9-B5E8-4838-A19A-5DB9A9C90420",
+       "name": "Lago",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/lago-b7da89b9",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "SignalFire"
+      ],
+      "source": {
+       "domain": "maddyness.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "E8E7F22E-C6D4-44F0-8298-5414740A7A02",
+      "url": "/deals/E8E7F22E-C6D4-44F0-8298-5414740A7A02",
+      "pageUrl": "https://funding.tech.eu/deals/E8E7F22E-C6D4-44F0-8298-5414740A7A02",
+      "date": "2024-02-20",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 32401407,
+      "amountEurStored": 32402967,
+      "amountNative": 35000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0802,
+       "asOf": "2024-02-20",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "147621E4-F8D8-4DCC-86BF-2349DFF94BAD",
+       "name": "Bioptimus",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/bioptimus-147621e4",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "AI"
+       ]
+      },
+      "investors": [
+       "Frst",
+       "NJF Capital",
+       "Xavier Niel",
+       "Bpifrance",
+       "Headline",
+       "Sofinnova Partners",
+       "Cathay Innovation",
+       "Hummingbird"
+      ],
+      "source": {
+       "domain": "maddyness.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "0D0F98BA-80EC-4AC0-AB25-A50D9FE85DAE",
+      "url": "/deals/0D0F98BA-80EC-4AC0-AB25-A50D9FE85DAE",
+      "pageUrl": "https://funding.tech.eu/deals/0D0F98BA-80EC-4AC0-AB25-A50D9FE85DAE",
+      "date": "2024-02-19",
+      "stage": "Seed",
+      "rawRoundType": "seed",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "C6FC0044-011F-4891-B794-DE2CAEE43E3A",
+       "name": "Avatar Medical",
+       "country": "France",
+       "pageUrl": "https://funding.tech.eu/companies/avatar-medical-c6fc0044",
+       "city": "Paris",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Rives Croissance",
+       "Cenitz",
+       "Plug and Play",
+       "Go Capital",
+       "Acorn Pacific Ventures"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     }
+    ],
+    "nextCursor": null,
+    "count": 42,
+    "appliedFilters": {
+     "country": "France",
+     "stage": "Seed",
+     "minAmountEur": 5000000,
+     "from": "2024-01-01",
+     "to": "2025-12-31"
+    },
+    "source": "Tech.eu Funding Explorer",
+    "methodology": "https://funding.tech.eu/methodology",
+    "incrementalSync": "https://funding.tech.eu/api/v1/changes"
+   }
+  }
+ ]
+}

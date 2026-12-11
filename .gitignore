@@ -1,0 +1,13 @@
+# PDF sources archivés localement (H-06) : non versionnés
+data/raw/**/*.pdf
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# fichiers intermédiaires de conversion
+*.tmp
+tools/*.md.txt
+~$*
+.DS_Store

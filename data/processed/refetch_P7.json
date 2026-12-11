@@ -1,0 +1,945 @@
+{
+ "phase": "P7",
+ "exigence": "E199",
+ "n_url": 77,
+ "resultats": [
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5a82e1c7ed915d74e34040a3/Financing_growth_in_innovative_firms.pdf",
+   "atomes": [
+    "E043.21",
+    "E044.21",
+    "E044.22",
+    "E044.23"
+   ],
+   "statut": "OK",
+   "controle": "4/4 extraits présents (copie 2026-12-10 18:52 UTC)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://british-business-bank.co.uk/about/research-and-publications/small-business-equity-tracker-2024",
+   "atomes": [
+    "E189.3"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent : 48 % à 8,8 Md£ en 2023",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://british-business-bank.co.uk/ourpartners/future-fund-breakthrough",
+   "atomes": [
+    "E035.21",
+    "E036.22",
+    "E037.21",
+    "E047.21",
+    "E059.21"
+   ],
+   "statut": "OK",
+   "controle": "5/5 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://cvca.hr/wp-content/uploads/2025/12/Atomico-Report_2025.pdf",
+   "atomes": [
+    "E149.1",
+    "E149.2",
+    "E149.3",
+    "E149.5"
+   ],
+   "statut": "OK",
+   "controle": "4/4 présents (p. 24, 27 ; « year-onyear » = coupure de ligne)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://dealroom.co/countries/germany/",
+   "atomes": [
+    "E055.11"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent (93 / 121 / 53)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://dealroom.co/countries/netherlands/",
+   "atomes": [
+    "E049.35"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent (1 140 / 830 / 480)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://dserver.bundestag.de/btd/21/004/2100472.pdf",
+   "atomes": [
+    "E124.1"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://dserver.bundestag.de/btd/21/079/2107999.pdf",
+   "atomes": [
+    "E039.14",
+    "E040.11",
+    "E041.11",
+    "E041.12"
+   ],
+   "statut": "OK",
+   "controle": "4/4 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/wdn-20260806-1",
+   "atomes": [
+    "E009.1",
+    "E010.1"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/295/2026/03/FC295621056_20260326.pdf",
+   "atomes": [
+    "E058.1",
+    "E058.2"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/295/2026/03/FC295621472_20260327.pdf",
+   "atomes": [
+    "E031.1",
+    "E031.2",
+    "E034.1",
+    "E034.2"
+   ],
+   "statut": "OK",
+   "controle": "4/4 présents (ligature « ff » altérée dans le PDF ; apostrophes typographiques)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://franceinvest.eu/wp-content/uploads/2025/03/Etude-dactivite-2024_France-Invest_VDEF.pdf",
+   "atomes": [
+    "E048.3",
+    "E049.2"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents (diapositives 24 et 55)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://invest-nl.nl/en/impact/our-portfolio/deep-tech-fund",
+   "atomes": [
+    "E035.32",
+    "E036.31",
+    "E037.33",
+    "E061.31"
+   ],
+   "statut": "OK",
+   "controle": "4/4 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://invest-nl.nl/en/impact/portfolio/dutch-future-fund",
+   "atomes": [
+    "E047.31",
+    "E058.32"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://invest-nl.nl/en/news/annual-report-2025-invest-nl-mobilises-413-billion-for-the-economy-of-tomorrow",
+   "atomes": [
+    "E030.31",
+    "E032.33",
+    "E033.31",
+    "E034.31"
+   ],
+   "statut": "OK",
+   "controle": "4/4 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://invest-nl.nl/en/news/deep-tech-fund-launched-for-knowledge-intensive-start-ups-and-scale-ups",
+   "atomes": [
+    "E059.31"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://invest-nl.nl/en/news/state-of-dutch-tech-2026-ready-for-scaling-to-global-size",
+   "atomes": [
+    "E190.1"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://invest-nl.nl/en/our-approach/funding/fund-investments",
+   "atomes": [
+    "E057.31",
+    "E057.32",
+    "E058.31"
+   ],
+   "statut": "OK",
+   "controle": "3/3 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://kpmg.com/nl/nl/over-ons/pers-en-media/persberichten/2026/01/recordkwartaal-voor-durfkapitaal-wereldwijd--investeerders-zette.html",
+   "atomes": [
+    "E048.33",
+    "E049.31",
+    "E049.32"
+   ],
+   "statut": "OK",
+   "controle": "3/3 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://nvp.nl/news-and-publications/news/startup-investments/",
+   "atomes": [
+    "E049.33",
+    "E288.1"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents (Q2 2025 : 79 → 101 deals)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://techleap.nl/wp-content/uploads/sites/2/2025/02/State-of-Dutch-Tech-Report-2025-updated.pdf",
+   "atomes": [
+    "E048.31",
+    "E048.32",
+    "E049.34",
+    "E051.31",
+    "E052.31",
+    "E054.31",
+    "E055.31",
+    "E140.2",
+    "E190.2",
+    "E190.3"
+   ],
+   "statut": "OK",
+   "controle": "5/5 contrôlés présents (10 atomes)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.banque-france.fr/system/files/2024-04/823415-Fiche-504.pdf",
+   "atomes": [
+    "E063.1",
+    "E063.2",
+    "E063.3",
+    "E063.4",
+    "E063.5"
+   ],
+   "statut": "OK",
+   "controle": "5/5 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/innovatiebox",
+   "atomes": [
+    "E039.32"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.bpifrance.com/?p=5463",
+   "atomes": [
+    "E030.1",
+    "E033.1"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.british-business-bank.co.uk/about-research-and-publications/small-business-equity-tracker-2025",
+   "atomes": [
+    "E189.4"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.british-business-bank.co.uk/news-and-events/news/2-5bn-british-patient-capital-programme-launched-enable-long-term-investment-innovative-companies-across-uk",
+   "atomes": [
+    "E033.21",
+    "E033.22",
+    "E056.21",
+    "E057.21"
+   ],
+   "statut": "OK",
+   "controle": "4/4 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-doubles-maximum-potential-commitment-new-enterprise",
+   "atomes": [
+    "E062.21",
+    "E062.22",
+    "E062.23",
+    "E062.24"
+   ],
+   "statut": "OK",
+   "controle": "4/4 présents (apostrophe typographique)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-publishes-five-year-strategic-plan-deliver-step-change-smaller-business",
+   "atomes": [
+    "E030.21",
+    "E031.21",
+    "E032.22",
+    "E034.21",
+    "E045.21"
+   ],
+   "statut": "OK",
+   "controle": "4/4 présents (5 atomes)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.british-business-bank.co.uk/news-and-events/news/equity-investment-smaller-uk-businesses-hit-record-ps181-billion-last-year",
+   "atomes": [
+    "E189.1",
+    "E189.7"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.british-business-bank.co.uk/news-and-events/news/final-future-fund-final-data-shows-scheme-completed-1-14bn-of-convertible-loan-agreements",
+   "atomes": [
+    "E011.3",
+    "E011.4",
+    "E011.5"
+   ],
+   "statut": "OK",
+   "controle": "3/3 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.british-business-bank.co.uk/news-and-events/news/research-shows-early-positive-impact-british-business-banks-nations-and-regions-investment-funds",
+   "atomes": [
+    "E047.22"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.british-business-bank.co.uk/news-and-events/news/uk-small-business-equity-investment-declined-11-in-2022-driven-by-a-downturn-in-market-conditions-in-second-half-of-the-year-as-ongoing-market-challenges-continue-into-2023",
+   "atomes": [
+    "E189.2"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent (16,7 Md£ en 2022)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.british-business-bank.co.uk/our-impact/research-and-publications/small-business-equity-tracker-2026",
+   "atomes": [
+    "E048.21",
+    "E048.22",
+    "E049.21",
+    "E058.21",
+    "E189.5",
+    "E189.6"
+   ],
+   "statut": "OK",
+   "controle": "5/5 présents (6 atomes)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/zukunftsfinanzierungsgesetz-2213554",
+   "atomes": [
+    "E042.11",
+    "E043.11",
+    "E043.12",
+    "E044.11",
+    "E044.12"
+   ],
+   "statut": "OK",
+   "controle": "5/5 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/start-up-strategie-2076422",
+   "atomes": [
+    "E035.11",
+    "E036.11",
+    "E062.12"
+   ],
+   "statut": "OK",
+   "controle": "3/3 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/Mittelstandsfinanzierung/beteiligungsfinanzierung.html",
+   "atomes": [
+    "E035.12",
+    "E062.13"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2020/02/kapitel-1-10-neue-forschungszulage-in-deutschland.html",
+   "atomes": [
+    "E039.11",
+    "E039.12",
+    "E039.13"
+   ],
+   "statut": "OK",
+   "controle": "3/3 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.bvkap.de/files/content/Statistiken/Statistik%20Deutschland/pdfs/20260311_BVK-Statistik_2025_Charts_final.pdf",
+   "atomes": [
+    "E126.2"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent (p. 18)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.economie.gouv.fr/loi-pacte-financer-croissance-entreprises",
+   "atomes": [
+    "E044.1"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.eif.org/products/all/dutch-future-fund",
+   "atomes": [
+    "E056.31"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.eif.org/what_we_do/equity/news/2020/invest-nl-eif-support-innovative-dutch-scale-ups.htm",
+   "atomes": [
+    "E181.5"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2022-12/le-cr-dit-d-imp-t-recherche-en-2019-semi-d-finitif---publication-longue-25903.pdf",
+   "atomes": [
+    "E039.2",
+    "E039.3"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents (p. 15-16)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-12/le-cr-dit-d-imp-t-recherche-en-2023---provisoire-38761.pdf",
+   "atomes": [
+    "E041.1"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent (ligne Ensemble)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.entreprises.gouv.fr/files/files/directions_services/agence-du-numerique/french-tech/amilabelfrenchtechseed.pdf",
+   "atomes": [
+    "E059.1",
+    "E059.2",
+    "E059.3",
+    "E061.1",
+    "E061.2",
+    "E062.3"
+   ],
+   "statut": "OK",
+   "controle": "5/5 présents (6 atomes)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.entreprises.gouv.fr/la-dge/actualites/investir-dans-la-france-de-2030-strategie-start-ups-industrielles-et-deep-tech",
+   "atomes": [
+    "E036.2",
+    "E038.3"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/fr-fr/insights/fast-growing-companies/documents/ey-barometre-vc-bilan-2025.pdf",
+   "atomes": [
+    "E048.1",
+    "E048.2",
+    "E049.1",
+    "E051.1",
+    "E051.2",
+    "E051.3",
+    "E184.4",
+    "E184.9"
+   ],
+   "statut": "OK",
+   "controle": "6/8 contrôlés présents, dont fintech 543 M€ et greentech « un milliard d'euros (-46 %) »",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.ey.com/de_de/functional/forms/download/2026/01/ey-startup-barometer-januar-2026",
+   "atomes": [
+    "E048.11"
+   ],
+   "statut": "OK",
+   "controle": "1/1 présent (méta-description)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.ey.com/fr_fr/newsroom/2023/01/barometre-ey-du-capital-risque-2022-une-annee-contrastee",
+   "atomes": [
+    "E184.1"
+   ],
+   "statut": "OK",
+   "controle": "chiffres présents : 13,5 Md€, 735 opérations (contrôle par faits ; citation longue refusée par l'outil)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.ey.com/fr_fr/newsroom/2024/01/barometre-ey-du-capital-risque-2023-une-annee-charniere",
+   "atomes": [
+    "E184.2"
+   ],
+   "statut": "OK",
+   "controle": "chiffres présents : 8,3 Md€, 715 opérations (contrôle par faits)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.ey.com/fr_fr/newsroom/2024/12/barometre-ey-du-capital-risque-2024---la-french-tech-face-au-def",
+   "atomes": [
+    "E184.3",
+    "E184.5",
+    "E184.6",
+    "E184.7",
+    "E184.8"
+   ],
+   "statut": "OK",
+   "controle": "5/5 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/erp-fondsinvestment.html",
+   "atomes": [
+    "E046.11",
+    "E047.11",
+    "E058.11",
+    "E058.12"
+   ],
+   "statut": "OK",
+   "controle": "4/4 faits présents (BMWE, 25 M€, 19,99 %, ERP + Zukunftsfonds)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/high-tech-gruenderfonds-bund.html",
+   "atomes": [
+    "E059.11",
+    "E059.12",
+    "E059.13",
+    "E061.11"
+   ],
+   "statut": "OK",
+   "controle": "4/4 présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/rueckgarantien-laender-bund.html",
+   "atomes": [
+    "E063.11",
+    "E063.12"
+   ],
+   "statut": "OK",
+   "controle": "2/2 présents (restitués en paraphrase par l'outil)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.gov.uk/government/news/new-375-million-scheme-to-drive-investment-in-innovative-firms-of-the-future-opens-for-applications",
+   "atomes": [
+    "E036.21",
+    "E038.21",
+    "E061.21"
+   ],
+   "statut": "OK",
+   "controle": "3/3 présents ; écart typographique : la phrase E038.21 continue après « industries » dans la source (pas de point final)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/patient-capital-review",
+   "atomes": [
+    "E042.21"
+   ],
+   "statut": "OK",
+   "controle": "titre présent (publié le 23/01/2017)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/statement-of-strategic-priorities-to-the-british-business-bank",
+   "atomes": [
+    "E034.22",
+    "E046.21"
+   ],
+   "statut": "OK",
+   "controle": "2/2 faits présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.gov.uk/government/statistics/enterprise-investment-scheme-and-seed-enterprise-investment-scheme-may-2026/enterprise-investment-scheme-and-seed-enterprise-investment-scheme-2026",
+   "atomes": [
+    "E039.21",
+    "E041.21",
+    "E041.22"
+   ],
+   "statut": "OK",
+   "controle": "3/3 faits présents (3 735 sociétés, 1 575 M£ ; 2 430, 276 M£)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.info.gouv.fr/actualite/france-2030-le-secretariat-general-pour-linvestissement-et-bpifrance-lancent-la-3e-generation-du-fonds-national-damorcage-dote-de-400-millions-deuros",
+   "atomes": [
+    "E056.2",
+    "E057.1",
+    "E058.3",
+    "E062.1",
+    "E062.2"
+   ],
+   "statut": "OK",
+   "controle": "5/5 faits présents (400 M€, 14,6 Md€, 45 → 29 %)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.info.gouv.fr/grand-dossier/france-2030/gouvernance-unifiee",
+   "atomes": [
+    "E045.1",
+    "E046.1",
+    "E047.1",
+    "E047.2"
+   ],
+   "statut": "OK",
+   "controle": "3/3 faits présents (le SGPI assure « cohérence et suivi » de France 2030)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.info.gouv.fr/upload/media/content/0001/05/283545fc5bed9148e150d108aeabcd16f5bfe131.pdf",
+   "atomes": [
+    "E035.1",
+    "E036.1",
+    "E037.1",
+    "E037.2",
+    "E038.1",
+    "E038.2"
+   ],
+   "statut": "OK",
+   "controle": "4/4 faits présents (2019 ; 1,5 Md€ ; < 1 an ; 2 M€)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Berichtsportal/Berichterstattung-2025/KfW-Capital/",
+   "atomes": [
+    "E030.11",
+    "E031.11",
+    "E033.11",
+    "E033.12",
+    "E034.11",
+    "E045.11",
+    "E056.11",
+    "E057.11"
+   ],
+   "statut": "OK",
+   "controle": "5/5 faits présents (100 %, 8e année, 153 fonds, ~2,9 Md€, mandat fédéral)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_874304.html",
+   "atomes": [
+    "E010.2",
+    "E010.4",
+    "E011.2"
+   ],
+   "statut": "OK",
+   "controle": "3/3 faits présents (0,24 % / 0,23 % ; 10,4 Md$ ; UK 23,8 Md$)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_841088.html",
+   "atomes": [
+    "E036.12",
+    "E038.11",
+    "E038.12"
+   ],
+   "statut": "OK",
+   "controle": "3/3 faits présents (13 Md€ ; 500 M€ ; 430 M€)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_882944.html",
+   "atomes": [
+    "E031.12",
+    "E058.13",
+    "E062.11"
+   ],
+   "statut": "OK",
+   "controle": "3/3 faits présents (2018 ; 748 M€ ; 4,8×)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025_EN.pdf",
+   "atomes": [
+    "E185.1",
+    "E185.10",
+    "E185.11",
+    "E185.12",
+    "E185.13",
+    "E185.14",
+    "E185.15",
+    "E185.2",
+    "E185.3",
+    "E185.4",
+    "E185.5",
+    "E185.6",
+    "E185.7",
+    "E185.8",
+    "E185.9"
+   ],
+   "statut": "OK",
+   "controle": "faits présents : source Dealroom/KfW au 05.01.2026, lignes Health/Energy/Fintech/Enterprise Software, seed et start-up 2021-2025, 26 % d'investisseurs US",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Volkswirtschaft-Kompakt/One-Pager-2025/VK-Nr.-255-Dezember-2025-VC-Investitionen.pdf",
+   "atomes": [
+    "E009.2",
+    "E010.3",
+    "E011.1"
+   ],
+   "statut": "OK",
+   "controle": "3/3 faits présents",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000038496242",
+   "atomes": [
+    "E042.1",
+    "E043.1"
+   ],
+   "statut": "OK",
+   "controle": "intitulé présent",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.oecd.org/en/publications/2026/03/financing-smes-and-entrepreneurs-2026_9098969d/full-report/leveraging-venture-capital-for-smes_484042d0.html",
+   "atomes": [
+    "E181.1",
+    "E181.2",
+    "E181.3",
+    "E181.4"
+   ],
+   "statut": "OK",
+   "controle": "4/4 faits présents (offset 200 000 : 45 % direct ; 2018, fonds privés seulement ; Invest-NL sous le ministère des Finances ; direct et indirect)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/11/ministerie-van-ezk-en-investnl-versterken-deep-tech-fonds-met-euro360-miljoen",
+   "atomes": [
+    "E036.32",
+    "E046.34",
+    "E059.32"
+   ],
+   "statut": "OK",
+   "controle": "3/3 faits présents (610 M€ ; ~2,4 ; EZK)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.rijksoverheid.nl/ministeries/ministerie-van-economische-zaken-en-klimaat/nieuws/2020/09/07/publieke-investeringen-vergroten-economische-groei-en-toekomstige-welvaart-kabinet-lanceert-nationaal-groeifonds",
+   "atomes": [
+    "E044.32",
+    "E044.33"
+   ],
+   "statut": "OK",
+   "controle": "2/2 faits présents (20 Md€ sur 5 ans ; 3 domaines)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.rijksoverheid.nl/ministeries/ministerie-van-economische-zaken/nieuws/2025/09/23/meer-groei-nederlandse-startups-en-scale-ups-door-meer-kapitaal-talent-en-verlenging-techleap",
+   "atomes": [
+    "E046.33",
+    "E047.32"
+   ],
+   "statut": "OK",
+   "controle": "2/2 faits présents (Karremans ; Techleap prolongé de 3 ans)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.rvo.nl/sites/default/files/2026-05/Focus-Jaarverslag-WBSO-in-2025_0.pdf",
+   "atomes": [
+    "E039.31",
+    "E041.31",
+    "E041.32",
+    "E041.33",
+    "E046.35"
+   ],
+   "statut": "OK",
+   "controle": "5/5 faits présents (18 932 ; 2 389 ; 1,9 Md€ ; EZK)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.rvo.nl/subsidies-financiering/groeifaciliteit",
+   "atomes": [
+    "E063.31",
+    "E063.32",
+    "E063.33"
+   ],
+   "statut": "OK",
+   "controle": "3/3 faits présents (50 % ; instruments ; 31/12/2024)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://www.rvo.nl/subsidies-regelingen/seed-capital",
+   "atomes": [
+    "E035.31",
+    "E037.31",
+    "E037.32",
+    "E038.31",
+    "E045.31",
+    "E062.31",
+    "E062.32"
+   ],
+   "statut": "OK",
+   "controle": "4/4 faits présents (131 fonds ; 7 ans ; 100 000 € - 5 M€ ; prêt sans intérêt)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://zoek.officielebekendmakingen.nl/kst-35123-D.pdf",
+   "atomes": [
+    "E042.31",
+    "E044.31",
+    "E044.34"
+   ],
+   "statut": "OK",
+   "controle": "3/3 faits présents (Machtiging ; 1,7 Md€ ; start-ups et scale-ups)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://zoek.officielebekendmakingen.nl/kst-35123-L.pdf",
+   "atomes": [
+    "E031.31",
+    "E032.32",
+    "E043.31",
+    "E046.31"
+   ],
+   "statut": "OK",
+   "controle": "4/4 faits présents (12/12/2019 ; 1,7 Md€ ; 4/12/2019 ; lettre du ministre EZK)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  },
+  {
+   "url": "https://zoek.officielebekendmakingen.nl/stcrt-2024-22500.pdf",
+   "atomes": [
+    "E046.32"
+   ],
+   "statut": "OK",
+   "controle": "1/1 fait présent (décret du 2/7/2024)",
+   "date": "2026-12-11",
+   "outil": "web_fetch"
+  }
+ ]
+}

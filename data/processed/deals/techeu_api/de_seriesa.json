@@ -1,0 +1,4043 @@
+{
+ "base_url": "https://funding.tech.eu/api/v1/rounds?country=Germany&stage=Series+A&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100",
+ "pages": [
+  {
+   "url": "https://funding.tech.eu/api/v1/rounds?country=Germany&stage=Series+A&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100",
+   "accessed": "2026-12-11T09:06:26Z",
+   "response": {
+    "data": [
+     {
+      "id": "5072D009-AF85-4189-8B0E-AFC15B762201",
+      "url": "/deals/5072D009-AF85-4189-8B0E-AFC15B762201",
+      "pageUrl": "https://funding.tech.eu/deals/5072D009-AF85-4189-8B0E-AFC15B762201",
+      "date": "2025-12-04",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 12500000,
+      "amountEurStored": 12500000,
+      "amountNative": 12500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "4520971E-A6E8-4035-8B04-4BF3566525C1",
+       "name": "Rail-Flow",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/rail-flow-4520971e",
+       "city": "Frankfurt",
+       "founded": null,
+       "sectors": [
+        "Transportation"
+       ]
+      },
+      "investors": [
+       "Futury Capital",
+       "Trill Impact",
+       "Bonsai Partners",
+       "Rethink Ventures",
+       "Climentum Capital"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "5E4B9AA9-F4C8-4F18-9489-C585BAAED632",
+      "url": "/deals/5E4B9AA9-F4C8-4F18-9489-C585BAAED632",
+      "pageUrl": "https://funding.tech.eu/deals/5E4B9AA9-F4C8-4F18-9489-C585BAAED632",
+      "date": "2025-11-27",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6041775,
+      "amountEurStored": 6056223,
+      "amountNative": 7000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1586,
+       "asOf": "2025-11-27",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "E4A1612F-3A39-4999-A7F3-25EAE405BC03",
+       "name": "Rencore",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/rencore-e4a1612f",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Hi Inov",
+       "Capnamic Ventures",
+       "UVC Partners"
+      ],
+      "source": {
+       "domain": "deutsche-startups.de",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "B7757931-62A3-4A45-B5E9-207E748AEEBF",
+      "url": "/deals/B7757931-62A3-4A45-B5E9-207E748AEEBF",
+      "pageUrl": "https://funding.tech.eu/deals/B7757931-62A3-4A45-B5E9-207E748AEEBF",
+      "date": "2025-11-18",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 18119068,
+      "amountEurStored": 18132445,
+      "amountNative": 21000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.159,
+       "asOf": "2025-11-18",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "632DC091-1DF8-4B20-B3D8-C521BA2AAD2C",
+       "name": "Peec AI",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/peec-ai-632dc091",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Antler",
+       "S20",
+       "identity.vc",
+       "Singular",
+       "Combination VC"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "0393F14A-0FF7-4C3B-B307-AE77CEC84624",
+      "url": "/deals/0393F14A-0FF7-4C3B-B307-AE77CEC84624",
+      "pageUrl": "https://funding.tech.eu/deals/0393F14A-0FF7-4C3B-B307-AE77CEC84624",
+      "date": "2025-11-17",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 43129475,
+      "amountEurStored": 43172487,
+      "amountNative": 50000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1593,
+       "asOf": "2025-11-17",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "D35E9593-0FB9-4F97-83D3-01B9FF89BDCB",
+       "name": "voize",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/voize-d35e9593",
+       "city": "Poznan",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "HV Capital",
+       "Y Combinator",
+       "Balderton Capital",
+       "Redalpine"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "9E44C207-BB4C-44B0-B72E-28BDFD290C4F",
+      "url": "/deals/9E44C207-BB4C-44B0-B72E-28BDFD290C4F",
+      "pageUrl": "https://funding.tech.eu/deals/9E44C207-BB4C-44B0-B72E-28BDFD290C4F",
+      "date": "2025-11-05",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 50000000,
+      "amountEurStored": 50000000,
+      "amountNative": 50000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "05ED547E-233E-46E8-916D-68903CDE3859",
+       "name": "Reflex Aerospace",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/reflex-aerospace-05ed547e",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Space"
+       ]
+      },
+      "investors": [
+       "Human Element",
+       "Bayern Kapital",
+       "Alpine Space Ventures",
+       "Renovatio Financial Investments",
+       "HTGF"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "A9DFE109-DD58-44A6-9BFF-C15677823ECF",
+      "url": "/deals/A9DFE109-DD58-44A6-9BFF-C15677823ECF",
+      "pageUrl": "https://funding.tech.eu/deals/A9DFE109-DD58-44A6-9BFF-C15677823ECF",
+      "date": "2025-11-03",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15000000,
+      "amountEurStored": 15000000,
+      "amountNative": 15000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "44C93088-4F15-4BF1-9276-E5B3DD6A3013",
+       "name": "The Icon League",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/the-icon-league-44c93088",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Sports"
+       ]
+      },
+      "investors": [
+       "Luigi Berlusconi’s H14 S.p.A.",
+       "David Fischer",
+       "Jürgen Klopp",
+       "HV Capital",
+       "Thomas Hagedorn"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "AEE22C1E-C8D5-4937-9C24-E6847BA835E6",
+      "url": "/deals/AEE22C1E-C8D5-4937-9C24-E6847BA835E6",
+      "pageUrl": "https://funding.tech.eu/deals/AEE22C1E-C8D5-4937-9C24-E6847BA835E6",
+      "date": "2025-10-30",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 7000000,
+      "amountEurStored": 7000000,
+      "amountNative": 7000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5AD8B87A-7F8C-4991-B84B-3C105103FB5A",
+       "name": "Q.ANT",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/q-ant-5ad8b87a",
+       "city": "Stuttgart",
+       "founded": null,
+       "sectors": [
+        "Deeptech"
+       ]
+      },
+      "investors": [
+       "Duquesne Family Office"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "CFFCCA40-3A57-4BCA-B955-3131AA0B492C",
+      "url": "/deals/CFFCCA40-3A57-4BCA-B955-3131AA0B492C",
+      "pageUrl": "https://funding.tech.eu/deals/CFFCCA40-3A57-4BCA-B955-3131AA0B492C",
+      "date": "2025-10-22",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10097523,
+      "amountEurStored": 10082469,
+      "amountNative": 11700000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1587,
+       "asOf": "2025-10-22",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "E8B90ACB-DD9B-419D-A5E2-B1550D78A228",
+       "name": "roclub",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/roclub-e8b90acb",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Speedinvest",
+       "Smedvig Ventures",
+       "YZR Capital"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "0103185E-3B2E-48BE-88C2-A4E35331F078",
+      "url": "/deals/0103185E-3B2E-48BE-88C2-A4E35331F078",
+      "pageUrl": "https://funding.tech.eu/deals/0103185E-3B2E-48BE-88C2-A4E35331F078",
+      "date": "2025-10-22",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8000000,
+      "amountEurStored": 8000000,
+      "amountNative": 8000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "08F5AD2F-31BE-4750-A0BE-13866E284A87",
+       "name": "etalytics",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/etalytics-08f5ad2f",
+       "city": "Darmstadt",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "Alstin Capital",
+       "BMH Hessen",
+       "M12",
+       "ebm-papst"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "307D9181-07BE-4DD0-8D23-0978DD835BEC",
+      "url": "/deals/307D9181-07BE-4DD0-8D23-0978DD835BEC",
+      "pageUrl": "https://funding.tech.eu/deals/307D9181-07BE-4DD0-8D23-0978DD835BEC",
+      "date": "2025-10-17",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 45000000,
+      "amountEurStored": 45000000,
+      "amountNative": 45000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "CCC25EE5-5025-467D-B68E-749EE486E24B",
+       "name": "HyImpulse",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/hyimpulse-ccc25ee5",
+       "city": "Neuenstadt am Kocher",
+       "founded": null,
+       "sectors": [
+        "Space"
+       ]
+      },
+      "investors": [
+       "GIMIC Ventures",
+       "Vienna Point",
+       "Start-UP BW Innovation Fonds",
+       "Campus Founders Ventures",
+       "Helantic",
+       "Mittelständische Beteiligungsgesellschaft (MBG) Baden-Württemberg",
+       "BTRON",
+       "Sparkassen-Beteiligungsgesellschaft (SBG) Heilbronn-Franken",
+       "Global Resilience Innovation Fund (GRIF)"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "E6EE6421-E4F6-4E4A-94EE-BF23F01ED0F9",
+      "url": "/deals/E6EE6421-E4F6-4E4A-94EE-BF23F01ED0F9",
+      "pageUrl": "https://funding.tech.eu/deals/E6EE6421-E4F6-4E4A-94EE-BF23F01ED0F9",
+      "date": "2025-10-14",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 31160737,
+      "amountEurStored": 31159065,
+      "amountNative": 36000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1553,
+       "asOf": "2025-10-14",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "89B4B374-3DB8-42BA-A918-2DDE1DC7B59C",
+       "name": "Arbio",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/arbio-89b4b374",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Proptech"
+       ]
+      },
+      "investors": [
+       "Din Bisevac",
+       "TaoTao",
+       "Eurazeo",
+       "Johannes Reck",
+       "Open Ocean",
+       "Philipp Freise",
+       "Justin Reizes",
+       "Atlantic Labs"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "5920F27D-8BF7-4C01-B928-7D224634506D",
+      "url": "/deals/5920F27D-8BF7-4C01-B928-7D224634506D",
+      "pageUrl": "https://funding.tech.eu/deals/5920F27D-8BF7-4C01-B928-7D224634506D",
+      "date": "2025-10-07",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 11572090,
+      "amountEurStored": 11569234,
+      "amountNative": 13500000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1666,
+       "asOf": "2025-10-07",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "83EC1C16-6CD3-4AE0-AE39-0F3D3E2FFEB1",
+       "name": "Energy Robotics",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/energy-robotics-83ec1c16",
+       "city": "Darmstadt",
+       "founded": 2019,
+       "sectors": [
+        "Robotics"
+       ]
+      },
+      "investors": [
+       "Climate Investment (CI)",
+       "Blue Bear Capital",
+       "Hessen Capital",
+       "Futury Capital",
+       "TADTech",
+       "Kensho VC"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "765EA1C4-4A25-4DCE-95CB-5ABFD3412F9E",
+      "url": "/deals/765EA1C4-4A25-4DCE-95CB-5ABFD3412F9E",
+      "pageUrl": "https://funding.tech.eu/deals/765EA1C4-4A25-4DCE-95CB-5ABFD3412F9E",
+      "date": "2025-09-23",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 9200000,
+      "amountEurStored": 9200000,
+      "amountNative": 9200000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "21436DB7-4089-4015-B27B-762A67CA38B9",
+       "name": "Sunhat",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/sunhat-21436db7",
+       "city": "Cologne",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "xdeck",
+       "WEPA Ventures",
+       "CommerzVentures",
+       "EnBW New Ventures",
+       "Capnamic"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "3481D607-54A0-4373-98BA-D272CBB3BF82",
+      "url": "/deals/3481D607-54A0-4373-98BA-D272CBB3BF82",
+      "pageUrl": "https://funding.tech.eu/deals/3481D607-54A0-4373-98BA-D272CBB3BF82",
+      "date": "2025-09-18",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 14000000,
+      "amountEurStored": 14000000,
+      "amountNative": 14000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "707250F1-5DE5-41AB-A865-DA7D2C1701AC",
+       "name": "Kertos",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/kertos-707250f1",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "seed+speed Ventures",
+       "10x Founders",
+       "Redstone",
+       "PiLabs",
+       "Portage Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C2C9ED99-1A6B-4193-AB6D-7020EF5EB81E",
+      "url": "/deals/C2C9ED99-1A6B-4193-AB6D-7020EF5EB81E",
+      "pageUrl": "https://funding.tech.eu/deals/C2C9ED99-1A6B-4193-AB6D-7020EF5EB81E",
+      "date": "2025-09-17",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8000000,
+      "amountEurStored": 8000000,
+      "amountNative": 8000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "7986E611-EC49-4E95-9F90-B3382B49C4FD",
+       "name": "Suena Energy",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/suena-energy-7986e611",
+       "city": "Hamburg",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "InnoEnergy",
+       "Energie 360°",
+       "Eneco",
+       "Santander",
+       "InnoEnergy",
+       "J.O.S.S."
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "FE959273-920A-4C36-AAF5-579BE8888F43",
+      "url": "/deals/FE959273-920A-4C36-AAF5-579BE8888F43",
+      "pageUrl": "https://funding.tech.eu/deals/FE959273-920A-4C36-AAF5-579BE8888F43",
+      "date": "2025-09-16",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 16000000,
+      "amountEurStored": 16000000,
+      "amountNative": 16000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "3B1E2E71-4889-46BE-96D4-190FB74BD052",
+       "name": "BIOWEG",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/bioweg-3b1e2e71",
+       "city": "Quakenbrück",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Dr.-Ing. Frank Jenner",
+       "NBank Capital",
+       "BonVenture",
+       "Axeleo Capital",
+       "EIC Fund"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C5AC6922-A937-4F98-A023-64E8256A83F0",
+      "url": "/deals/C5AC6922-A937-4F98-A023-64E8256A83F0",
+      "pageUrl": "https://funding.tech.eu/deals/C5AC6922-A937-4F98-A023-64E8256A83F0",
+      "date": "2025-09-10",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8000000,
+      "amountEurStored": 8000000,
+      "amountNative": 8000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "ECBB83DD-CD5A-4A4C-BE6C-EDF3B87C90A9",
+       "name": "Meet5",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/meet5-ecbb83dd",
+       "city": "Frankfurt",
+       "founded": 2017,
+       "sectors": [
+        "Consumer"
+       ]
+      },
+      "investors": [
+       "Peak"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "3EC473EC-FB97-4F13-A39E-F600F3A83AF3",
+      "url": "/deals/3EC473EC-FB97-4F13-A39E-F600F3A83AF3",
+      "pageUrl": "https://funding.tech.eu/deals/3EC473EC-FB97-4F13-A39E-F600F3A83AF3",
+      "date": "2025-09-09",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15000000,
+      "amountEurStored": 15000000,
+      "amountNative": 15000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "1E11F062-2848-4F83-B051-3F75464E6FC3",
+       "name": "Proxima Fusion",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/proxima-fusion-1e11f062",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "CDP Venture Capital",
+       "Brevan Howard",
+       "the European Innovation Council Fund (EICF)"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "A92FA1CC-587B-4D32-B72E-47E8EFDB3DB4",
+      "url": "/deals/A92FA1CC-587B-4D32-B72E-47E8EFDB3DB4",
+      "pageUrl": "https://funding.tech.eu/deals/A92FA1CC-587B-4D32-B72E-47E8EFDB3DB4",
+      "date": "2025-09-04",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 18000000,
+      "amountEurStored": 18000000,
+      "amountNative": 18000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "2D4D31E9-2388-4CA7-A169-080869AE3674",
+       "name": "Fernride",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/fernride-2d4d31e9",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Transportation"
+       ]
+      },
+      "investors": [
+       "Thomas Müller",
+       "Helantic",
+       "venture capital",
+       "dual-use investors",
+       "Family Offices",
+       "strategic investors"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "280E1715-981B-4F73-8C81-801F3EC18B7A",
+      "url": "/deals/280E1715-981B-4F73-8C81-801F3EC18B7A",
+      "pageUrl": "https://funding.tech.eu/deals/280E1715-981B-4F73-8C81-801F3EC18B7A",
+      "date": "2025-09-02",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10000000,
+      "amountEurStored": 10000000,
+      "amountNative": 10000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "DE94C172-63C9-435E-81AF-93F337F1B928",
+       "name": "Tangany",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/tangany-de94c172",
+       "city": "Munich",
+       "founded": 2018,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Heliad Crypto Partners",
+       "Elevator Ventures",
+       "Baader Bank"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "5D06DB68-5ABF-4C59-A777-B0CFF09B3B7F",
+      "url": "/deals/5D06DB68-5ABF-4C59-A777-B0CFF09B3B7F",
+      "pageUrl": "https://funding.tech.eu/deals/5D06DB68-5ABF-4C59-A777-B0CFF09B3B7F",
+      "date": "2025-08-06",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 12000000,
+      "amountEurStored": 12000000,
+      "amountNative": 12000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "4E31A40B-C78E-4E0F-8D4D-4A3EE7B39F63",
+       "name": "Tanso Technologies",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/tanso-technologies-4e31a40b",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Fortino Capital",
+       "Capnamic",
+       "UVC Partners",
+       "HenQ"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "238E82D9-94D5-4368-BA04-C5670C61108B",
+      "url": "/deals/238E82D9-94D5-4368-BA04-C5670C61108B",
+      "pageUrl": "https://funding.tech.eu/deals/238E82D9-94D5-4368-BA04-C5670C61108B",
+      "date": "2025-07-30",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 13300000,
+      "amountEurStored": 13300000,
+      "amountNative": 13300000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "EF5D7AC5-3A2E-43D1-B593-501E26839D0F",
+       "name": "Certivity",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/certivity-ef5d7ac5",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Deeptech"
+       ]
+      },
+      "investors": [
+       "High-Tech Gründerfonds (HTGF)",
+       "UVC Partners",
+       "Earlybird X",
+       "Almaz Capital",
+       "Plug and Play"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "B1350046-54AC-49A2-AA2D-DB48B8A4A202",
+      "url": "/deals/B1350046-54AC-49A2-AA2D-DB48B8A4A202",
+      "pageUrl": "https://funding.tech.eu/deals/B1350046-54AC-49A2-AA2D-DB48B8A4A202",
+      "date": "2025-07-29",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 11000000,
+      "amountEurStored": 11000000,
+      "amountNative": 11000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "2C848243-51BA-49B2-9181-5F2399600CE8",
+       "name": "ARX Robotics",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/arx-robotics-2c848243",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Robotics",
+        "Defence"
+       ]
+      },
+      "investors": [
+       "HV Capital",
+       "SpeedInvest"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "DAA747DB-1AD7-4E2F-B6DF-DE8576FD9996",
+      "url": "/deals/DAA747DB-1AD7-4E2F-B6DF-DE8576FD9996",
+      "pageUrl": "https://funding.tech.eu/deals/DAA747DB-1AD7-4E2F-B6DF-DE8576FD9996",
+      "date": "2025-07-23",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 49462732,
+      "amountEurStored": 49424713,
+      "amountNative": 58000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1726,
+       "asOf": "2025-07-23",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "28BEF697-2EF1-4823-B822-7F4F96FE2C54",
+       "name": "Buena",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/buena-28bef697",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Proptech"
+       ]
+      },
+      "investors": [
+       "20VC",
+       "GV"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "AECA3BF8-1126-4561-BA34-BCADCFDBA37B",
+      "url": "/deals/AECA3BF8-1126-4561-BA34-BCADCFDBA37B",
+      "pageUrl": "https://funding.tech.eu/deals/AECA3BF8-1126-4561-BA34-BCADCFDBA37B",
+      "date": "2025-07-17",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 62000000,
+      "amountEurStored": 62000000,
+      "amountNative": 62000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5AD8B87A-7F8C-4991-B84B-3C105103FB5A",
+       "name": "Q.ANT",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/q-ant-5ad8b87a",
+       "city": "Stuttgart",
+       "founded": null,
+       "sectors": [
+        "Deeptech"
+       ]
+      },
+      "investors": [
+       "Verve Ventures",
+       "UVC Partners",
+       "Onsight Ventures",
+       "Lea Partners",
+       "L-Bank",
+       "TRUMPF",
+       "imec.xpand",
+       "Grazia Equity",
+       "EXF Alpha of Venionaire Capital",
+       "Cherry Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C7514E1E-214C-4B28-8F9C-C91EF90EC157",
+      "url": "/deals/C7514E1E-214C-4B28-8F9C-C91EF90EC157",
+      "pageUrl": "https://funding.tech.eu/deals/C7514E1E-214C-4B28-8F9C-C91EF90EC157",
+      "date": "2025-07-15",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 12000000,
+      "amountEurStored": 12000000,
+      "amountNative": 12000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5AFC9299-8516-438D-A5D5-4A19E4B762A4",
+       "name": "Ordio",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/ordio-5afc9299",
+       "city": "Cologne",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Simon Capital",
+       "Capnamic",
+       "3VC",
+       "Swiss family office Wecken & Cie."
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "AB5A5885-9F90-4732-913C-A2F4CDE34489",
+      "url": "/deals/AB5A5885-9F90-4732-913C-A2F4CDE34489",
+      "pageUrl": "https://funding.tech.eu/deals/AB5A5885-9F90-4732-913C-A2F4CDE34489",
+      "date": "2025-06-26",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10000000,
+      "amountEurStored": 10000000,
+      "amountNative": 10000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "DE892BB3-CFD2-451D-9ED7-782578B42009",
+       "name": "Climatiq",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/climatiq-de892bb3",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Cherry Ventures",
+       "Alstin Capital",
+       "Singular VC"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "5CE19884-B8B5-4B8F-B0E8-4167DA1D2388",
+      "url": "/deals/5CE19884-B8B5-4B8F-B0E8-4167DA1D2388",
+      "pageUrl": "https://funding.tech.eu/deals/5CE19884-B8B5-4B8F-B0E8-4167DA1D2388",
+      "date": "2025-06-26",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 11543395,
+      "amountEurStored": 11499276,
+      "amountNative": 13500000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1695,
+       "asOf": "2025-06-26",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "30F56795-E5EE-4F0A-A24E-577B65636BCD",
+       "name": "Lidrotec",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/lidrotec-30f56795",
+       "city": "Bochum",
+       "founded": null,
+       "sectors": [
+        "Deeptech"
+       ]
+      },
+      "investors": [
+       "NRW.BANK",
+       "Lam Research Corporation",
+       "Goose Capital",
+       "Lam Capital",
+       "ZEISS Ventures",
+       "Gründerfonds Ruhr"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "DB60015D-5507-4351-A5BF-71A9A552FF11",
+      "url": "/deals/DB60015D-5507-4351-A5BF-71A9A552FF11",
+      "pageUrl": "https://funding.tech.eu/deals/DB60015D-5507-4351-A5BF-71A9A552FF11",
+      "date": "2025-06-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 20000000,
+      "amountEurStored": 20000000,
+      "amountNative": 20000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "4ADD3A6A-CE4C-4DED-B4B2-81CB7E65B01E",
+       "name": "Synthflow",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/synthflow-4add3a6a",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Atlantic Labs",
+       "Singular",
+       "Accel"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "3F8DB5F4-7C66-4A94-8360-6B85A573B9A8",
+      "url": "/deals/3F8DB5F4-7C66-4A94-8360-6B85A573B9A8",
+      "pageUrl": "https://funding.tech.eu/deals/3F8DB5F4-7C66-4A94-8360-6B85A573B9A8",
+      "date": "2025-06-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8500000,
+      "amountEurStored": 8500000,
+      "amountNative": 8500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "CA9F97FE-04EA-4C41-9F2C-AD065C92EAB7",
+       "name": "Unchained Robotics",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/unchained-robotics-ca9f97fe",
+       "city": "Paderborn",
+       "founded": null,
+       "sectors": [
+        "Robotics"
+       ]
+      },
+      "investors": [
+       "D11Z Ventures",
+       "Future Industry Ventures",
+       "Direttissima Growth Partners",
+       "vent.io",
+       "Navivo Capital"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "95433D95-48B3-4C2F-9E4D-0C75194297F9",
+      "url": "/deals/95433D95-48B3-4C2F-9E4D-0C75194297F9",
+      "pageUrl": "https://funding.tech.eu/deals/95433D95-48B3-4C2F-9E4D-0C75194297F9",
+      "date": "2025-06-18",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 17300000,
+      "amountEurStored": 17300000,
+      "amountNative": 17300000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5DCFEA93-E85D-4FE4-90ED-188C3FC84236",
+       "name": "Mercanis",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/mercanis-5dcfea93",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Dr Marcell Vollmer",
+       "Signals.VC",
+       "Partech",
+       "Victor Jacobsson",
+       "AVP",
+       "Mirko Novakovic",
+       "Dr Ulrich Piepel",
+       "SpeedInvest",
+       "Capmont Technology"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "075FE18A-CC77-4EC8-B1D0-F652D085B1D5",
+      "url": "/deals/075FE18A-CC77-4EC8-B1D0-F652D085B1D5",
+      "pageUrl": "https://funding.tech.eu/deals/075FE18A-CC77-4EC8-B1D0-F652D085B1D5",
+      "date": "2025-06-12",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 27600483,
+      "amountEurStored": 27714242,
+      "amountNative": 32000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1594,
+       "asOf": "2025-06-12",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "247830FD-E90B-48D6-B6EA-3AB16BB2A721",
+       "name": "Payrails",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/payrails-247830fd",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "Andreessen Horowitz",
+       "General Catalyst",
+       "HV Capital",
+       "EQT Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "16972141-3CAD-409B-AF89-0B4A26F56B05",
+      "url": "/deals/16972141-3CAD-409B-AF89-0B4A26F56B05",
+      "pageUrl": "https://funding.tech.eu/deals/16972141-3CAD-409B-AF89-0B4A26F56B05",
+      "date": "2025-06-11",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 130000000,
+      "amountEurStored": 130000000,
+      "amountNative": 130000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "1E11F062-2848-4F83-B051-3F75464E6FC3",
+       "name": "Proxima Fusion",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/proxima-fusion-1e11f062",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "High-Tech Gründerfonds (HTGF)",
+       "Plural",
+       "Club degli Investitori",
+       "Omnes Capital",
+       "Elaia Partners",
+       "Bayern Kapital",
+       "Balderton Capital",
+       "UVC Partners",
+       "Cherry Ventures",
+       "Lightspeed Ventures",
+       "Leitmotif",
+       "Visionaries Tomorrow",
+       "DeepTech & Climate Fonds (DTCF)",
+       "Redalpine"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "56B4F43E-C547-4C34-A2F7-6C34EDC27186",
+      "url": "/deals/56B4F43E-C547-4C34-A2F7-6C34EDC27186",
+      "pageUrl": "https://funding.tech.eu/deals/56B4F43E-C547-4C34-A2F7-6C34EDC27186",
+      "date": "2025-06-04",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 12000000,
+      "amountEurStored": 12000000,
+      "amountNative": 12000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "EAAC18AF-721F-4924-94A8-CB5694D2B45E",
+       "name": "Baobab",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/baobab-eaac18af",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Cybersecurity"
+       ]
+      },
+      "investors": [
+       "eCapital",
+       "Viola FinTech"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "8BC21BC8-E7C1-45F4-A010-EADD15D78792",
+      "url": "/deals/8BC21BC8-E7C1-45F4-A010-EADD15D78792",
+      "pageUrl": "https://funding.tech.eu/deals/8BC21BC8-E7C1-45F4-A010-EADD15D78792",
+      "date": "2025-05-22",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 24000000,
+      "amountEurStored": 24000000,
+      "amountNative": 24000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "78469D26-30AA-4F99-9296-5866A252DB39",
+       "name": "trawa",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/trawa-78469d26",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "Headline"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "F3C49704-B876-4566-80FF-6546BD5FF297",
+      "url": "/deals/F3C49704-B876-4566-80FF-6546BD5FF297",
+      "pageUrl": "https://funding.tech.eu/deals/F3C49704-B876-4566-80FF-6546BD5FF297",
+      "date": "2025-05-21",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 24700000,
+      "amountEurStored": 24700000,
+      "amountNative": 24700000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "FC601AA2-B66D-4CE3-B686-CBEEC3DB91C7",
+       "name": "Flip",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/flip-fc601aa2",
+       "city": "Stuttgart",
+       "founded": 2015,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Roland Berger",
+       "HV Capital",
+       "Notion Capital",
+       "LEA Partners"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "AFB44164-2226-4E9C-8FA6-8248B02F6F47",
+      "url": "/deals/AFB44164-2226-4E9C-8FA6-8248B02F6F47",
+      "pageUrl": "https://funding.tech.eu/deals/AFB44164-2226-4E9C-8FA6-8248B02F6F47",
+      "date": "2025-05-19",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15000000,
+      "amountEurStored": 15000000,
+      "amountNative": 15000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "D69B3D6C-FFEA-49B8-91D9-0CDBDB88B86D",
+       "name": "remberg",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/remberg-d69b3d6c",
+       "city": "Munich",
+       "founded": 2018,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Acton Capital",
+       "Earlybird",
+       "SpeedInvest",
+       "Fly Ventures",
+       "Oxx"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "25AF1771-B884-4FC7-A49E-612FFFEA9040",
+      "url": "/deals/25AF1771-B884-4FC7-A49E-612FFFEA9040",
+      "pageUrl": "https://funding.tech.eu/deals/25AF1771-B884-4FC7-A49E-612FFFEA9040",
+      "date": "2025-04-29",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 18000000,
+      "amountEurStored": 18000000,
+      "amountNative": 18000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "B01623CD-B595-4DDA-B337-4F8A01B8BCE5",
+       "name": "Eeden",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/eeden-b01623cd",
+       "city": "Mönchengladbach",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Henkel Ventures",
+       "Forbion",
+       "NRW.Venture"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "AADD8D54-8902-49DC-B1CD-BA20065E99B1",
+      "url": "/deals/AADD8D54-8902-49DC-B1CD-BA20065E99B1",
+      "pageUrl": "https://funding.tech.eu/deals/AADD8D54-8902-49DC-B1CD-BA20065E99B1",
+      "date": "2025-04-28",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 31000000,
+      "amountEurStored": 31000000,
+      "amountNative": 31000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "2C848243-51BA-49B2-9181-5F2399600CE8",
+       "name": "ARX Robotics",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/arx-robotics-2c848243",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Robotics",
+        "Defence"
+       ]
+      },
+      "investors": [
+       "HV Capital",
+       "Omnes Capital",
+       "Project A",
+       "NATO Innovation Fund (NIF)"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C7232B14-26FE-4FF8-83C2-7564CA65E99A",
+      "url": "/deals/C7232B14-26FE-4FF8-83C2-7564CA65E99A",
+      "pageUrl": "https://funding.tech.eu/deals/C7232B14-26FE-4FF8-83C2-7564CA65E99A",
+      "date": "2025-04-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 25534912,
+      "amountEurStored": 25524641,
+      "amountNative": 29000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1357,
+       "asOf": "2025-04-25",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "22F34C68-BB99-4844-8FBF-1697B8E1B593",
+       "name": "Symbiotic",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/symbiotic-22f34c68",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "Polygon",
+       "Pantera Capital",
+       "Starkware",
+       "Coinbase Ventures",
+       "Aave"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "F7D07352-F911-42D3-8116-2C3463BD5889",
+      "url": "/deals/F7D07352-F911-42D3-8116-2C3463BD5889",
+      "pageUrl": "https://funding.tech.eu/deals/F7D07352-F911-42D3-8116-2C3463BD5889",
+      "date": "2025-03-19",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6000000,
+      "amountEurStored": 6000000,
+      "amountNative": 6000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "0C7960D9-0121-4395-A92F-82DC5770EE98",
+       "name": "Kaiko Systems",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/kaiko-systems-0c7960d9",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Motion Ventures",
+       "Flashpoint Venture Growth",
+       "Hi Inov"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "568AED24-E9AF-438F-8C56-7A1BAE09CCBB",
+      "url": "/deals/568AED24-E9AF-438F-8C56-7A1BAE09CCBB",
+      "pageUrl": "https://funding.tech.eu/deals/568AED24-E9AF-438F-8C56-7A1BAE09CCBB",
+      "date": "2025-03-18",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 16500000,
+      "amountEurStored": 16500000,
+      "amountNative": 16500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "FC0F8979-C8C8-455E-831A-D735D1EAB02B",
+       "name": "Doinstruct",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/doinstruct-fc0f8979",
+       "city": "Osnabrück",
+       "founded": null,
+       "sectors": [
+        "Edtech"
+       ]
+      },
+      "investors": [
+       "HV Capital",
+       "High-Tech Gründerfonds (HTGF)",
+       "Creandum",
+       "D11Z Ventures"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "CBDB5290-1188-47BE-AFF2-7C802293890D",
+      "url": "/deals/CBDB5290-1188-47BE-AFF2-7C802293890D",
+      "pageUrl": "https://funding.tech.eu/deals/CBDB5290-1188-47BE-AFF2-7C802293890D",
+      "date": "2025-03-13",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6500000,
+      "amountEurStored": 6500000,
+      "amountNative": 6500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "6645108F-7825-4217-A2DC-409BDDD0D892",
+       "name": "TastyUrban",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/tastyurban-6645108f",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Foodtech"
+       ]
+      },
+      "investors": [
+       "Earlybird-X",
+       "Cardumen Capital",
+       "Fulcrum",
+       "IBB Ventures",
+       "Monte Carlo Capital"
+      ],
+      "source": {
+       "domain": "techfundingnews.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "EFBBD768-E470-4FE0-92B2-5D56831DF728",
+      "url": "/deals/EFBBD768-E470-4FE0-92B2-5D56831DF728",
+      "pageUrl": "https://funding.tech.eu/deals/EFBBD768-E470-4FE0-92B2-5D56831DF728",
+      "date": "2025-03-12",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10000000,
+      "amountEurStored": 10000000,
+      "amountNative": 10000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "EF16FCF9-62D2-431A-87AE-12485FCFC605",
+       "name": "Vantis",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/vantis-ef16fcf9",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Bayern Kapital",
+       "b2venture",
+       "Angelini Ventures",
+       "firstminute capital",
+       "Twip Impact Ventures"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "9986F226-7E1A-4189-AA90-9827644FEAAB",
+      "url": "/deals/9986F226-7E1A-4189-AA90-9827644FEAAB",
+      "pageUrl": "https://funding.tech.eu/deals/9986F226-7E1A-4189-AA90-9827644FEAAB",
+      "date": "2025-03-06",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10250000,
+      "amountEurStored": 10250000,
+      "amountNative": 10250000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "DCCDE9B9-9D88-4F36-B2D3-385BB9186521",
+       "name": "Alpine Eagle",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/alpine-eagle-dccde9b9",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "IQ Capital"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C9B45BA2-4F1F-4F2E-9C6D-F33436A5F3EB",
+      "url": "/deals/C9B45BA2-4F1F-4F2E-9C6D-F33436A5F3EB",
+      "pageUrl": "https://funding.tech.eu/deals/C9B45BA2-4F1F-4F2E-9C6D-F33436A5F3EB",
+      "date": "2025-02-20",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 14100000,
+      "amountEurStored": 14100000,
+      "amountNative": 14100000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "950A909E-6DD3-44E8-9C83-61B1B1404C12",
+       "name": "Metycle",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/metycle-950a909e",
+       "city": "Cologne",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Partech",
+       "Market One Capital",
+       "Project A",
+       "DFF Ventures",
+       "2150 VC"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "F9C228CC-F8F3-4530-9C36-6F5576002D0D",
+      "url": "/deals/F9C228CC-F8F3-4530-9C36-6F5576002D0D",
+      "pageUrl": "https://funding.tech.eu/deals/F9C228CC-F8F3-4530-9C36-6F5576002D0D",
+      "date": "2025-02-12",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 26000000,
+      "amountEurStored": 26000000,
+      "amountNative": 26000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "B064E9B8-40FB-43FA-ADB4-3312161B6DF2",
+       "name": "Lanch",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/lanch-b064e9b8",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Transportation"
+       ]
+      },
+      "investors": [
+       "Felix Capital",
+       "HV Capital"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "128563F0-D072-4111-BB9A-ECE97E922EF8",
+      "url": "/deals/128563F0-D072-4111-BB9A-ECE97E922EF8",
+      "pageUrl": "https://funding.tech.eu/deals/128563F0-D072-4111-BB9A-ECE97E922EF8",
+      "date": "2025-02-06",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 30000000,
+      "amountEurStored": 30000000,
+      "amountNative": 30000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "6D6FB121-9B2F-4D49-BE08-DFC800CBA8D6",
+       "name": "Avelios Medical",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/avelios-medical-6d6fb121",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Sequoia"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "D3798815-3DCF-4D1C-94FD-8AD43500F82D",
+      "url": "/deals/D3798815-3DCF-4D1C-94FD-8AD43500F82D",
+      "pageUrl": "https://funding.tech.eu/deals/D3798815-3DCF-4D1C-94FD-8AD43500F82D",
+      "date": "2025-01-29",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10000000,
+      "amountEurStored": 10000000,
+      "amountNative": 10000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "F0F46D89-3ACB-4FBF-B78F-FB77A4F1BD56",
+       "name": "Ocell",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/ocell-f0f46d89",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Summiteer",
+       "AENU",
+       "Bayern Kapital",
+       "Max Viessmann",
+       "Capnamic"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "2E903690-C772-4D70-88BF-6963A30F16D7",
+      "url": "/deals/2E903690-C772-4D70-88BF-6963A30F16D7",
+      "pageUrl": "https://funding.tech.eu/deals/2E903690-C772-4D70-88BF-6963A30F16D7",
+      "date": "2025-01-22",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15000000,
+      "amountEurStored": 15000000,
+      "amountNative": 15000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "C80FCD8A-46F0-4DA1-826C-0EB5CBB99C3E",
+       "name": "Project Eaden",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/project-eaden-c80fcd8a",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Foodtech"
+       ]
+      },
+      "investors": [
+       "Planet A Ventures",
+       "Creandum",
+       "DeepTech & Climate Fonds (DTCF)",
+       "Happiness Capital",
+       "AgriFoodTech Venture Alliance",
+       "REWE Group",
+       "FoodLabs"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "BD04E07F-3C0D-454F-A8A0-7EDD2A49A374",
+      "url": "/deals/BD04E07F-3C0D-454F-A8A0-7EDD2A49A374",
+      "pageUrl": "https://funding.tech.eu/deals/BD04E07F-3C0D-454F-A8A0-7EDD2A49A374",
+      "date": "2025-01-20",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 25000000,
+      "amountEurStored": 25000000,
+      "amountNative": 25000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "2F6B60ED-4EBB-404B-BDDC-B1F71516E858",
+       "name": "Sereact",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/sereact-2f6b60ed",
+       "city": "Stuttgart",
+       "founded": null,
+       "sectors": [
+        "Robotics"
+       ]
+      },
+      "investors": [
+       "Point Nine",
+       "Niklas Köhler",
+       "Creandum",
+       "Nico Rosberg",
+       "Ott Kaukver",
+       "Torsten Reil",
+       "Lars Nordwall",
+       "Air Street Capital",
+       "Mehdi Ghissassi"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "76D31680-0259-4192-AAB7-F09FFD712905",
+      "url": "/deals/76D31680-0259-4192-AAB7-F09FFD712905",
+      "pageUrl": "https://funding.tech.eu/deals/76D31680-0259-4192-AAB7-F09FFD712905",
+      "date": "2025-01-20",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 16000000,
+      "amountEurStored": 16000000,
+      "amountNative": 16000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "7E04D04A-ABA7-45AE-8B49-46130E868129",
+       "name": "Ecoplanet",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/ecoplanet-7e04d04a",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "HV Capital",
+       "EQT Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "EBC7CDC0-7CA8-4580-90F9-72B10C870794",
+      "url": "/deals/EBC7CDC0-7CA8-4580-90F9-72B10C870794",
+      "pageUrl": "https://funding.tech.eu/deals/EBC7CDC0-7CA8-4580-90F9-72B10C870794",
+      "date": "2025-01-02",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 7993411,
+      "amountEurStored": 8044166,
+      "amountNative": 8250000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0321,
+       "asOf": "2025-01-02",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "983735F1-0B6D-4FDB-84A7-56147E8BCC84",
+       "name": "Apheris AI",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/apheris-ai-983735f1",
+       "city": "Berlin",
+       "founded": 2019,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Hejka",
+       "eCapital"
+      ],
+      "source": {
+       "domain": "techcrunch.com",
+       "tier": "tier1"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "7263B264-0AE1-4C4C-A8CE-477BA9B2925D",
+      "url": "/deals/7263B264-0AE1-4C4C-A8CE-477BA9B2925D",
+      "pageUrl": "https://funding.tech.eu/deals/7263B264-0AE1-4C4C-A8CE-477BA9B2925D",
+      "date": "2024-12-19",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 14000000,
+      "amountEurStored": 14000000,
+      "amountNative": 14000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "2FE30537-7AD4-4FB7-9D25-9AB8E1179723",
+       "name": "Vaeridion",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/vaeridion-2fe30537",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Transportation"
+       ]
+      },
+      "investors": [
+       "Andreas Kupke",
+       "Vsquared Ventures",
+       "World Fund",
+       "Schwarz Holding",
+       "InnovationQuarter",
+       "Project A Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "AF57488B-1BB7-4E16-8871-C84561094917",
+      "url": "/deals/AF57488B-1BB7-4E16-8871-C84561094917",
+      "pageUrl": "https://funding.tech.eu/deals/AF57488B-1BB7-4E16-8871-C84561094917",
+      "date": "2024-11-28",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 13000000,
+      "amountEurStored": 13000000,
+      "amountNative": 13000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "9E62F9EA-4638-419C-90B6-E58F5A55BDFF",
+       "name": "Predium",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/predium-9e62f9ea",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Mutschler Ventures",
+       "b2venture",
+       "Norrsken VC",
+       "UVC Partners"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "B911839D-FAAA-45A4-ABDA-D819688FDC1E",
+      "url": "/deals/B911839D-FAAA-45A4-ABDA-D819688FDC1E",
+      "pageUrl": "https://funding.tech.eu/deals/B911839D-FAAA-45A4-ABDA-D819688FDC1E",
+      "date": "2024-11-26",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8000000,
+      "amountEurStored": 8000000,
+      "amountNative": 8000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "08F5AD2F-31BE-4750-A0BE-13866E284A87",
+       "name": "etalytics",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/etalytics-08f5ad2f",
+       "city": "Darmstadt",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "TF H IV Technologiefonds Hessen",
+       "ebm-papst",
+       "Alstin Capital"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "FC16A849-A324-463B-8550-57E27810B793",
+      "url": "/deals/FC16A849-A324-463B-8550-57E27810B793",
+      "pageUrl": "https://funding.tech.eu/deals/FC16A849-A324-463B-8550-57E27810B793",
+      "date": "2024-11-12",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 20721484,
+      "amountEurStored": 20730642,
+      "amountNative": 22000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0617,
+       "asOf": "2024-11-12",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A5F23AA8-82B1-490F-8B5F-E9DFFF691478",
+       "name": "Klim",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/klim-a5f23aa8",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Agritech"
+       ]
+      },
+      "investors": [
+       "Ananda Impact Ventures",
+       "Elevator Ventures",
+       "AgFunder",
+       "Achmea",
+       "Rabobank",
+       "Earthshot Ventures",
+       "Norinchukin Bank",
+       "BNP Paribas"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "7510C54D-D935-4D7B-A029-932E6EED4134",
+      "url": "/deals/7510C54D-D935-4D7B-A029-932E6EED4134",
+      "pageUrl": "https://funding.tech.eu/deals/7510C54D-D935-4D7B-A029-932E6EED4134",
+      "date": "2024-11-12",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8500000,
+      "amountEurStored": 8500000,
+      "amountNative": 8500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "4FECF37F-0490-44DE-B935-1B9D2613A7E5",
+       "name": "Kugu",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/kugu-4fecf37f",
+       "city": "Berlin",
+       "founded": 2019,
+       "sectors": [
+        "Proptech"
+       ]
+      },
+      "investors": [
+       "Wecken & Cie.",
+       "Michael Lowak",
+       "Tengelmann Ventures",
+       "Gewobag ID",
+       "Axel Müller",
+       "IBB Ventures",
+       "Future Energy Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "BD8B0A24-DF71-40BF-83D7-B2D9A895957E",
+      "url": "/deals/BD8B0A24-DF71-40BF-83D7-B2D9A895957E",
+      "pageUrl": "https://funding.tech.eu/deals/BD8B0A24-DF71-40BF-83D7-B2D9A895957E",
+      "date": "2024-11-04",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 20000000,
+      "amountEurStored": 20000000,
+      "amountNative": 20000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "B17AE205-CE8A-4FD7-AA83-DB6DF8906299",
+       "name": "TCC",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/tcc-b17ae205",
+       "city": "Hamburg",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Captain Thomas Pötzsch"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "51BCF0C6-DFE6-4BB1-83CA-6422E180FA88",
+      "url": "/deals/51BCF0C6-DFE6-4BB1-83CA-6422E180FA88",
+      "pageUrl": "https://funding.tech.eu/deals/51BCF0C6-DFE6-4BB1-83CA-6422E180FA88",
+      "date": "2024-10-28",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8500000,
+      "amountEurStored": 8500000,
+      "amountNative": 8500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "29B422BA-6F59-4A5B-8704-48BB0A0EC565",
+       "name": "paretos",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/paretos-29b422ba",
+       "city": "Heidelberg",
+       "founded": null,
+       "sectors": [
+        "AI",
+        "Software"
+       ]
+      },
+      "investors": [
+       "Interface Capital",
+       "Lea Partners",
+       "Acton Capital",
+       "Hannes Ametsreiter",
+       "UVC Partners"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "154895BF-1E00-4279-BD08-7F8FE38125B8",
+      "url": "/deals/154895BF-1E00-4279-BD08-7F8FE38125B8",
+      "pageUrl": "https://funding.tech.eu/deals/154895BF-1E00-4279-BD08-7F8FE38125B8",
+      "date": "2024-10-24",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6300000,
+      "amountEurStored": 6300000,
+      "amountNative": 6300000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "884A2756-BA19-43D9-AC49-B1C9665C5423",
+       "name": "Recyda",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/recyda-884a2756",
+       "city": "Freiburg",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Cusp Capital"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "A88CFA13-D72B-49B3-BFD7-53C8D8E895FF",
+      "url": "/deals/A88CFA13-D72B-49B3-BFD7-53C8D8E895FF",
+      "pageUrl": "https://funding.tech.eu/deals/A88CFA13-D72B-49B3-BFD7-53C8D8E895FF",
+      "date": "2024-09-30",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 13665595,
+      "amountEurStored": 13753143,
+      "amountNative": 15300000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1196,
+       "asOf": "2024-09-30",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "1C002660-DE81-48C9-9073-2C3F91A6987D",
+       "name": "Mindpeak",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/mindpeak-1c002660",
+       "city": null,
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "European Innovation Council Fund",
+       "ZEISS Ventures",
+       "InnoVentureFund",
+       "AI.FUND"
+      ],
+      "source": {
+       "domain": "webrazzi.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "216FA32B-8919-4437-AA39-03F083D31F3C",
+      "url": "/deals/216FA32B-8919-4437-AA39-03F083D31F3C",
+      "pageUrl": "https://funding.tech.eu/deals/216FA32B-8919-4437-AA39-03F083D31F3C",
+      "date": "2024-09-30",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 12200000,
+      "amountEurStored": 12200000,
+      "amountNative": 12200000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "463751E5-9A9D-4736-86C7-AB18E548E78C",
+       "name": "Atlas Metrics",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/atlas-metrics-463751e5",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Cherry Ventures",
+       "Redstone",
+       "b2ventures",
+       "MMC Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "6386F928-731A-4709-BDFA-E711252823CA",
+      "url": "/deals/6386F928-731A-4709-BDFA-E711252823CA",
+      "pageUrl": "https://funding.tech.eu/deals/6386F928-731A-4709-BDFA-E711252823CA",
+      "date": "2024-09-13",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 55951629,
+      "amountEurStored": 55906020,
+      "amountNative": 62000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.1081,
+       "asOf": "2024-09-13",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "EE8DD7B9-27D8-4566-A069-A4F5C496AC61",
+       "name": "Reverion",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/reverion-ee8dd7b9",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "UVC Partners",
+       "Possible Ventures",
+       "Green Generation Fund",
+       "The European Innovation Council Fund (EIC Fund)",
+       "Honda Motor",
+       "Extantia Capital",
+       "Doral Energy-Tech Ventures",
+       "Energy Impact Partners (EIP)"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "BE121B34-9DB4-4E01-B65E-314DB710BE7F",
+      "url": "/deals/BE121B34-9DB4-4E01-B65E-314DB710BE7F",
+      "pageUrl": "https://funding.tech.eu/deals/BE121B34-9DB4-4E01-B65E-314DB710BE7F",
+      "date": "2024-09-10",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15000000,
+      "amountEurStored": 15000000,
+      "amountNative": 15000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "777B9102-2500-4756-9902-06D67D8DAF14",
+       "name": "Retraced",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/retraced-777b9102",
+       "city": "Düsseldorf",
+       "founded": 2019,
+       "sectors": [
+        "Fashion"
+       ]
+      },
+      "investors": [
+       "Alante Capital",
+       "Samaipata",
+       "Partech",
+       "F-Log Ventures",
+       "Alstin Capital"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "7B41FA85-D6A0-4782-807D-4275ACD1D346",
+      "url": "/deals/7B41FA85-D6A0-4782-807D-4275ACD1D346",
+      "pageUrl": "https://funding.tech.eu/deals/7B41FA85-D6A0-4782-807D-4275ACD1D346",
+      "date": "2024-09-05",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 13000000,
+      "amountEurStored": 13000000,
+      "amountNative": 13000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "3954F621-55A7-49F9-927D-0B6778973993",
+       "name": "Reonic",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/reonic-3954f621",
+       "city": "Augsburg",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Puzzle Ventures",
+       "Northzone",
+       "Point Nine"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "97167DD0-2A34-4C6F-86FC-7028422DA490",
+      "url": "/deals/97167DD0-2A34-4C6F-86FC-7028422DA490",
+      "pageUrl": "https://funding.tech.eu/deals/97167DD0-2A34-4C6F-86FC-7028422DA490",
+      "date": "2024-09-03",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "7D58EBFB-6EC3-42FD-ADFA-2ECD5E440C86",
+       "name": "OceanScore",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/oceanscore-7d58ebfb",
+       "city": "Hamburg ",
+       "founded": null,
+       "sectors": [
+        "Legaltech"
+       ]
+      },
+      "investors": [
+       "Stolt Ventures",
+       "Portline",
+       "theDOCK",
+       "Motion Ventures"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C2C84DC0-7689-44A1-B7A5-E370CF1E6A7F",
+      "url": "/deals/C2C84DC0-7689-44A1-B7A5-E370CF1E6A7F",
+      "pageUrl": "https://funding.tech.eu/deals/C2C84DC0-7689-44A1-B7A5-E370CF1E6A7F",
+      "date": "2024-08-01",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 40000000,
+      "amountEurStored": 40000000,
+      "amountNative": 40000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "277B05B4-C5D2-413C-9040-621682DF2C29",
+       "name": "MYNE",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/myne-277b05b4",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Proptech"
+       ]
+      },
+      "investors": [
+       "Limestone Capital AG",
+       "Motive Ventures",
+       "Scope Hanson"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "F29B77A6-C86E-45A8-86C8-D66F7641BB05",
+      "url": "/deals/F29B77A6-C86E-45A8-86C8-D66F7641BB05",
+      "pageUrl": "https://funding.tech.eu/deals/F29B77A6-C86E-45A8-86C8-D66F7641BB05",
+      "date": "2024-07-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 11980463,
+      "amountEurStored": 11983533,
+      "amountNative": 13000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0851,
+       "asOf": "2024-07-25",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "32AD5356-1670-44A3-A0AD-7E33AD2BDD04",
+       "name": "Deepc",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/deepc-32ad5356",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Sofinnova Partners",
+       "Winning Mindset Ventures",
+       "Bertelsmann Investments",
+       "KHP Ventures",
+       "Swisshealth Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "AC36EDFB-9522-4214-B027-FD807051F7AA",
+      "url": "/deals/AC36EDFB-9522-4214-B027-FD807051F7AA",
+      "pageUrl": "https://funding.tech.eu/deals/AC36EDFB-9522-4214-B027-FD807051F7AA",
+      "date": "2024-07-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 14284398,
+      "amountEurStored": 14285122,
+      "amountNative": 15500000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0851,
+       "asOf": "2024-07-25",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "267C1CA8-CD2D-45CB-8E6F-383B6344E6A1",
+       "name": "Bunch",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/bunch-267c1ca8",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Broadhaven Ventures",
+       "Motive Ventures",
+       "Cherry Ventures",
+       "TinyVC",
+       "Collective Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "6E9B5D22-5623-4718-BACA-FD09A6845E95",
+      "url": "/deals/6E9B5D22-5623-4718-BACA-FD09A6845E95",
+      "pageUrl": "https://funding.tech.eu/deals/6E9B5D22-5623-4718-BACA-FD09A6845E95",
+      "date": "2024-07-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6000000,
+      "amountEurStored": 6000000,
+      "amountNative": 6000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "03DF146F-4373-4CAA-A87C-8FEE6D4ABDBE",
+       "name": "Meisterwerk",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/meisterwerk-03df146f",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Seed plus Speed",
+       "I2BF Global Ventures",
+       "NEXXUS",
+       "Wecken & Cie",
+       "Innovation Nest",
+       "Marcus Krüger Syndicate",
+       "Speedinvest",
+       "Semapa Next"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "AA3FA02E-B5C3-4B40-8F7D-90B69B458FF1",
+      "url": "/deals/AA3FA02E-B5C3-4B40-8F7D-90B69B458FF1",
+      "pageUrl": "https://funding.tech.eu/deals/AA3FA02E-B5C3-4B40-8F7D-90B69B458FF1",
+      "date": "2024-07-08",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 50000000,
+      "amountEurStored": 50000000,
+      "amountNative": 50000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "38DA42C0-4AB3-4791-AC09-2B67EEFF7EA5",
+       "name": "planqc",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/planqc-38da42c0",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Deeptech"
+       ]
+      },
+      "investors": [
+       "UVC Partners",
+       "DeepTech & Climate Fonds (DTCF)",
+       "CATRON Holding",
+       "SpeedInvest",
+       "Max-Planck Foundation",
+       "Bayern Kapital"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "EF254BE0-2B0A-42EA-949D-290D9A5832BA",
+      "url": "/deals/EF254BE0-2B0A-42EA-949D-290D9A5832BA",
+      "pageUrl": "https://funding.tech.eu/deals/EF254BE0-2B0A-42EA-949D-290D9A5832BA",
+      "date": "2024-06-27",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 11200000,
+      "amountEurStored": 11200000,
+      "amountNative": 11200000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5B59F030-E578-4CE3-9798-434D319E6ACA",
+       "name": "Bling",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/bling-5b59f030",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "Neosfer",
+       "Angel Invest Ventures",
+       "Peak",
+       "Owl Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "B7AE159A-4C6F-4813-920F-30DB381CB66E",
+      "url": "/deals/B7AE159A-4C6F-4813-920F-30DB381CB66E",
+      "pageUrl": "https://funding.tech.eu/deals/B7AE159A-4C6F-4813-920F-30DB381CB66E",
+      "date": "2024-06-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 28200000,
+      "amountEurStored": 28200000,
+      "amountNative": 28200000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "415AC2D6-7964-4DF3-88CB-429BD5CE1E2E",
+       "name": "Hive Technologies",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/hive-technologies-415ac2d6",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "E-commerce"
+       ]
+      },
+      "investors": [
+       "Picus Capital",
+       "Earlybird Venture Capital",
+       "alfa8",
+       "Atempo Growth",
+       "Tiger Global"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "7401CAA0-F533-4834-8ED6-8FE47DA4136A",
+      "url": "/deals/7401CAA0-F533-4834-8ED6-8FE47DA4136A",
+      "pageUrl": "https://funding.tech.eu/deals/7401CAA0-F533-4834-8ED6-8FE47DA4136A",
+      "date": "2024-06-21",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 9356287,
+      "amountEurStored": 9364103,
+      "amountNative": 10000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0688,
+       "asOf": "2024-06-21",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "AE250CA6-90B6-48C3-8479-A72991757F61",
+       "name": "Zing Coach",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/zing-coach-ae250ca6",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Triple Point Capital",
+       "Zubr Capital"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "FE3C71E7-B70E-4F5D-84E5-02053C7BC0ED",
+      "url": "/deals/FE3C71E7-B70E-4F5D-84E5-02053C7BC0ED",
+      "pageUrl": "https://funding.tech.eu/deals/FE3C71E7-B70E-4F5D-84E5-02053C7BC0ED",
+      "date": "2024-06-19",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5500000,
+      "amountEurStored": 5500000,
+      "amountNative": 5500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "50A3A3B9-7706-4929-AFE2-F631CBD4FB5F",
+       "name": "StoryBox",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/storybox-50a3a3b9",
+       "city": "San Francisco",
+       "founded": 2009,
+       "sectors": [
+        "Marketing"
+       ]
+      },
+      "investors": [
+       "Wille Finance",
+       "High-Tech Gründerfonds (HTGF)",
+       "CK Ventures",
+       "G8 Way Ventures",
+       "BayBG"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "587A73CE-3D6F-45E9-BDF5-C3DC142EDCF8",
+      "url": "/deals/587A73CE-3D6F-45E9-BDF5-C3DC142EDCF8",
+      "pageUrl": "https://funding.tech.eu/deals/587A73CE-3D6F-45E9-BDF5-C3DC142EDCF8",
+      "date": "2024-06-06",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5700000,
+      "amountEurStored": 5700000,
+      "amountNative": 5700000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "9C3BD5B8-4861-452B-ABB6-845F3131F432",
+       "name": "Quantica",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/quantica-9c3bd5b8",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "West Hill Capital",
+       "Quantica management",
+       "Big Bang Angels"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "A124A500-6A58-4D9B-86EB-27BB333127BF",
+      "url": "/deals/A124A500-6A58-4D9B-86EB-27BB333127BF",
+      "pageUrl": "https://funding.tech.eu/deals/A124A500-6A58-4D9B-86EB-27BB333127BF",
+      "date": "2024-06-05",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 9197940,
+      "amountEurStored": 9196197,
+      "amountNative": 10000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0872,
+       "asOf": "2024-06-05",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "C915E04A-A0A1-49CD-8F91-FB5A0599999A",
+       "name": "Dive",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/dive-c915e04a",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Senovo Capital Management",
+       "First Momentum Ventures",
+       "Segenia Capital",
+       "D. E. Shaw group"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "5CB4B9A2-9448-4922-8ADC-94191DBD34E5",
+      "url": "/deals/5CB4B9A2-9448-4922-8ADC-94191DBD34E5",
+      "pageUrl": "https://funding.tech.eu/deals/5CB4B9A2-9448-4922-8ADC-94191DBD34E5",
+      "date": "2024-06-05",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 12000000,
+      "amountEurStored": 12000000,
+      "amountNative": 12000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "3821F2DA-7B3A-4344-AC22-77383C4DC2E3",
+       "name": "Plancraft",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/plancraft-3821f2da",
+       "city": "Hamburg",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "BitStone Capital",
+       "Creandum",
+       "High-Tech Gründerfonds (HTGF)"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C71474D0-CD34-48B9-BF22-306447ECB0C9",
+      "url": "/deals/C71474D0-CD34-48B9-BF22-306447ECB0C9",
+      "pageUrl": "https://funding.tech.eu/deals/C71474D0-CD34-48B9-BF22-306447ECB0C9",
+      "date": "2024-06-04",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 13500000,
+      "amountEurStored": 13500000,
+      "amountNative": 13500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "4857FCEC-DF2E-4344-AB3F-04352779552C",
+       "name": "re:cap",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/re-cap-4857fcec",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "Project A",
+       "Entrée Capital",
+       "Felix Capital"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C2AB76F0-E0A3-42EE-A61A-53CA3CAB44A6",
+      "url": "/deals/C2AB76F0-E0A3-42EE-A61A-53CA3CAB44A6",
+      "pageUrl": "https://funding.tech.eu/deals/C2AB76F0-E0A3-42EE-A61A-53CA3CAB44A6",
+      "date": "2024-05-21",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10000000,
+      "amountEurStored": 10000000,
+      "amountNative": 10000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "592742AA-2858-4DD2-9C41-86C3283DEF3C",
+       "name": "reev",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/reev-592742aa",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "N-ERGIE",
+       "Future Energy Ventures",
+       "Blue Earth Capital"
+      ],
+      "source": {
+       "domain": "siliconcanals.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "D937B343-C272-477A-88AD-2044734C5F02",
+      "url": "/deals/D937B343-C272-477A-88AD-2044734C5F02",
+      "pageUrl": "https://funding.tech.eu/deals/D937B343-C272-477A-88AD-2044734C5F02",
+      "date": "2024-05-17",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 16599041,
+      "amountEurStored": 16522280,
+      "amountNative": 18000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0844,
+       "asOf": "2024-05-17",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "F2DDDDB2-79E7-4398-9966-8C3E654FC66E",
+       "name": "Codesphere",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/codesphere-f2ddddb2",
+       "city": "Munich",
+       "founded": 2020,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "LEA Partners",
+       "42CAP",
+       "468 Capital",
+       "Begin Capital",
+       "Creandum"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C413988A-9E72-434A-8313-E222391252F6",
+      "url": "/deals/C413988A-9E72-434A-8313-E222391252F6",
+      "pageUrl": "https://funding.tech.eu/deals/C413988A-9E72-434A-8313-E222391252F6",
+      "date": "2024-05-16",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 11000000,
+      "amountEurStored": 11000000,
+      "amountNative": 11000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A987AC84-3C40-4608-831E-1BFEE9BA6311",
+       "name": "Caeli Wind",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/caeli-wind-a987ac84",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Energy"
+       ]
+      },
+      "investors": [
+       "Notion Capital",
+       "High-Tech Gründerfonds (HTGF)",
+       "Santander Alternative Investments"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "6FC352A9-904B-447A-8EC8-42D16A6020DA",
+      "url": "/deals/6FC352A9-904B-447A-8EC8-42D16A6020DA",
+      "pageUrl": "https://funding.tech.eu/deals/6FC352A9-904B-447A-8EC8-42D16A6020DA",
+      "date": "2024-05-15",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 55000000,
+      "amountEurStored": 55000000,
+      "amountNative": 55000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "C5FCED6D-54FF-4E94-B8A9-FA05CCC543BC",
+       "name": "cylib",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/cylib-c5fced6d",
+       "city": "Aachen",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "NRW.Venture",
+       "World Fund",
+       "Speedinvest",
+       "10x Founders",
+       "Vsquared Ventures",
+       "Bosch Ventures",
+       "Porsche Ventures",
+       "DeepTech & Climate Fund (DTCF)"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "A684DAEB-3A08-4D5E-B967-FA918C486B1F",
+      "url": "/deals/A684DAEB-3A08-4D5E-B967-FA918C486B1F",
+      "pageUrl": "https://funding.tech.eu/deals/A684DAEB-3A08-4D5E-B967-FA918C486B1F",
+      "date": "2024-05-08",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 18616774,
+      "amountEurStored": 18601208,
+      "amountNative": 20000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0743,
+       "asOf": "2024-05-08",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "3DFFB14C-12B7-42F4-A4A0-C55A87E0229A",
+       "name": "Insempra",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/insempra-3dffb14c",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Henkel dx Ventures",
+       "Possible Ventures",
+       "Acequia Capital",
+       "Blueyard Capital",
+       "Bayern Kapital",
+       "Alante Capital",
+       "EQT Ventures",
+       "Taavet Sten"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "4E9D57C4-CB34-43CD-B745-B7C63FCC420F",
+      "url": "/deals/4E9D57C4-CB34-43CD-B745-B7C63FCC420F",
+      "pageUrl": "https://funding.tech.eu/deals/4E9D57C4-CB34-43CD-B745-B7C63FCC420F",
+      "date": "2024-04-17",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 18000000,
+      "amountEurStored": 18000000,
+      "amountNative": 18000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A5308401-83B7-4940-8439-F28FC311F370",
+       "name": "Pliant",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/pliant-a5308401",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "PayPal Ventures",
+       "Motive Ventures",
+       "SBI Investment",
+       "Alstin Capital"
+      ],
+      "source": {
+       "domain": "deutsche-startups.de",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "D8C4BEC1-2FC5-4561-99A6-5103109CAA57",
+      "url": "/deals/D8C4BEC1-2FC5-4561-99A6-5103109CAA57",
+      "pageUrl": "https://funding.tech.eu/deals/D8C4BEC1-2FC5-4561-99A6-5103109CAA57",
+      "date": "2024-04-16",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 23000000,
+      "amountEurStored": 23000000,
+      "amountNative": 23000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "00B665AD-7CA8-4CE6-8B25-4238570400BB",
+       "name": "FinMid",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/finmid-00b665ad",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "Max Tayenthal",
+       "Earlybird VC",
+       "Blossom Capital"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "31A05226-9884-4C16-86B2-B639D6675F1E",
+      "url": "/deals/31A05226-9884-4C16-86B2-B639D6675F1E",
+      "pageUrl": "https://funding.tech.eu/deals/31A05226-9884-4C16-86B2-B639D6675F1E",
+      "date": "2024-04-16",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 6500000,
+      "amountEurStored": 6500000,
+      "amountNative": 6500000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "FE0C9178-B5E5-45EC-9313-0846BF61D19C",
+       "name": "Cozero",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/cozero-fe0c9178",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Henrik Larsen",
+       "Torben Schreiter",
+       "NewAlpha Asset Management",
+       "Kvanted Ventures",
+       "EnBW New Ventures (ENV)",
+       "Gero Decker",
+       "André Christ"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A",
+      "url": "/deals/CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A",
+      "pageUrl": "https://funding.tech.eu/deals/CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A",
+      "date": "2024-04-04",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 18429783,
+      "amountEurStored": 18419785,
+      "amountNative": 20000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0852,
+       "asOf": "2024-04-04",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "067A17D5-9155-4183-89B1-7ABB3971959F",
+       "name": "ikas",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/ikas-067a17d5",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Re-Pie Portföy",
+       "IFC"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "76BD34B5-7D97-4741-A565-3B046A9C976A",
+      "url": "/deals/76BD34B5-7D97-4741-A565-3B046A9C976A",
+      "pageUrl": "https://funding.tech.eu/deals/76BD34B5-7D97-4741-A565-3B046A9C976A",
+      "date": "2024-03-14",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15100000,
+      "amountEurStored": 15100000,
+      "amountNative": 15100000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "1D0A966A-F5CA-431D-8331-026DBDB739FE",
+       "name": "NeoTaste",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/neotaste-1d0a966a",
+       "city": "Osnabrück",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Earlybird Venture Capital",
+       "Burda Principal Investments (BPI)"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "88C7AD6A-9FF9-4A5B-AFF0-C9E3D2D045FB",
+      "url": "/deals/88C7AD6A-9FF9-4A5B-AFF0-C9E3D2D045FB",
+      "pageUrl": "https://funding.tech.eu/deals/88C7AD6A-9FF9-4A5B-AFF0-C9E3D2D045FB",
+      "date": "2024-03-11",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5491488,
+      "amountEurStored": 5483944,
+      "amountNative": 6000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0926,
+       "asOf": "2024-03-11",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "7E9370AB-B467-4CB7-A48B-D2AC45D1725F",
+       "name": "Steadybit",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/steadybit-7e9370ab",
+       "city": "Cologne",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Paladin Capital Group"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "F93D2A6F-4211-48C4-8101-0EF5434B0060",
+      "url": "/deals/F93D2A6F-4211-48C4-8101-0EF5434B0060",
+      "pageUrl": "https://funding.tech.eu/deals/F93D2A6F-4211-48C4-8101-0EF5434B0060",
+      "date": "2024-02-29",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 14779235,
+      "amountEurStored": 14751207,
+      "amountNative": 16000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0826,
+       "asOf": "2024-02-29",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "45C66562-AA1C-44D2-8D13-FC40ABDB8056",
+       "name": "Heyflow",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/heyflow-45c66562",
+       "city": "Hamburg",
+       "founded": null,
+       "sectors": [
+        "Marketing"
+       ]
+      },
+      "investors": [
+       "Project A Ventures",
+       "Singular",
+       "Atlantic Labs"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "C883798C-EE68-48E5-8055-6A9C6EE883B0",
+      "url": "/deals/C883798C-EE68-48E5-8055-6A9C6EE883B0",
+      "pageUrl": "https://funding.tech.eu/deals/C883798C-EE68-48E5-8055-6A9C6EE883B0",
+      "date": "2024-02-21",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 9600000,
+      "amountEurStored": 9600000,
+      "amountNative": 9600000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "5934F341-9B03-497A-A901-3D5AAEDD2E3B",
+       "name": "Threedy",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/threedy-5934f341",
+       "city": "Darmstadt",
+       "founded": null,
+       "sectors": [
+        "Software"
+       ]
+      },
+      "investors": [
+       "Trumpf Venture",
+       "Futury Capital",
+       "Fraunhofer Venture",
+       "EquityPitcher Ventures",
+       "Matterwave Ventures",
+       "High-Tech Gründerfonds (HTGF)",
+       "LBBW Venture Capital GmbH"
+      ],
+      "source": {
+       "domain": "eu-startups.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "591B6E16-EA15-4C67-AB00-0BF484F16DC7",
+      "url": "/deals/591B6E16-EA15-4C67-AB00-0BF484F16DC7",
+      "pageUrl": "https://funding.tech.eu/deals/591B6E16-EA15-4C67-AB00-0BF484F16DC7",
+      "date": "2024-02-20",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 5000000,
+      "amountEurStored": 5000000,
+      "amountNative": 5000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A622D355-AD1B-4D57-A4F5-2DB36ACC149D",
+       "name": "Altavo",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/altavo-a622d355",
+       "city": "Dresden",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Unternehmen Saxonia Systems Holding",
+       "High-Tech Gründerfonds (HTGF)",
+       "OCCIDENT",
+       "Technologiegründerfonds Sachsen (TGFS)",
+       "Novalis Biotech",
+       "bm-t Beteiligungsmanagement Thüringen GmbH",
+       "TUDAG TU"
+      ],
+      "source": {
+       "domain": "finsmes.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "02603E37-E08A-4256-AEB0-FF437F573BDF",
+      "url": "/deals/02603E37-E08A-4256-AEB0-FF437F573BDF",
+      "pageUrl": "https://funding.tech.eu/deals/02603E37-E08A-4256-AEB0-FF437F573BDF",
+      "date": "2024-02-16",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 18573551,
+      "amountEurStored": 18583302,
+      "amountNative": 20000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0768,
+       "asOf": "2024-02-16",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "D0F85B0F-F3D9-447C-9AAC-B37018DA5AB5",
+       "name": "Flower Labs",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/flower-labs-d0f85b0f",
+       "city": "Hamburg",
+       "founded": null,
+       "sectors": [
+        "AI"
+       ]
+      },
+      "investors": [
+       "Clem Delangue",
+       "Beta Works",
+       "Felicis Ventures",
+       "Scott Chacon",
+       "First Spark Ventures",
+       "Factorial Capital",
+       "Pioneer Fund",
+       "Mozilla Ventures",
+       "Y Combinator"
+      ],
+      "source": {
+       "domain": "webrazzi.com",
+       "tier": "established"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "A3433F16-B1BE-493A-A9C8-4B9C70D1A77F",
+      "url": "/deals/A3433F16-B1BE-493A-A9C8-4B9C70D1A77F",
+      "pageUrl": "https://funding.tech.eu/deals/A3433F16-B1BE-493A-A9C8-4B9C70D1A77F",
+      "date": "2024-02-08",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 19520357,
+      "amountEurStored": 19514153,
+      "amountNative": 21000000,
+      "currency": "USD",
+      "fx": {
+       "rate": 1.0758,
+       "asOf": "2024-02-08",
+       "source": "ECB"
+      },
+      "company": {
+       "id": "72568D4E-BD4B-4D29-A083-0CEDB445D81D",
+       "name": "Daedalus",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/daedalus-72568d4e",
+       "city": "Karlsruhe",
+       "founded": null,
+       "sectors": [
+        "Robotics"
+       ]
+      },
+      "investors": [
+       "Addition",
+       "NGP Capital",
+       "Khosla Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "43D57CF9-83EA-4A7C-95E7-641DDEC4FE88",
+      "url": "/deals/43D57CF9-83EA-4A7C-95E7-641DDEC4FE88",
+      "pageUrl": "https://funding.tech.eu/deals/43D57CF9-83EA-4A7C-95E7-641DDEC4FE88",
+      "date": "2024-02-01",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 14200000,
+      "amountEurStored": 14200000,
+      "amountNative": 14200000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "CDF299C8-B263-4FC0-9D32-57671BC2B84D",
+       "name": "Planet A Foods",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/planet-a-foods-cdf299c8",
+       "city": "Munich",
+       "founded": null,
+       "sectors": [
+        "Foodtech"
+       ]
+      },
+      "investors": [
+       "TriplePoint Capital",
+       "Cherry Ventures",
+       "Mudcake",
+       "Nucleus Capital",
+       "Omnes Capital",
+       "Feast Ventures",
+       "World Fund"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "5760B0A5-C452-488B-8FFD-EEA8DE96EFCC",
+      "url": "/deals/5760B0A5-C452-488B-8FFD-EEA8DE96EFCC",
+      "pageUrl": "https://funding.tech.eu/deals/5760B0A5-C452-488B-8FFD-EEA8DE96EFCC",
+      "date": "2024-01-31",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8000000,
+      "amountEurStored": 8000000,
+      "amountNative": 8000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "11EDB180-BD05-4A33-BE86-14B6EEC6E693",
+       "name": "Myosotis",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/myosotis-11edb180",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Healthtech"
+       ]
+      },
+      "investors": [
+       "Twip",
+       "Carpe Diem",
+       "Mountain Partners",
+       "TVM Capital GmbH",
+       "Capacura",
+       "Think Health",
+       "Agaplesion",
+       "Plug & Play Ventures",
+       "Round Hill Ventures",
+       "BonVenture"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "1D2B203A-C824-48D8-B0E9-485E3347374B",
+      "url": "/deals/1D2B203A-C824-48D8-B0E9-485E3347374B",
+      "pageUrl": "https://funding.tech.eu/deals/1D2B203A-C824-48D8-B0E9-485E3347374B",
+      "date": "2024-01-25",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 10300000,
+      "amountEurStored": 10300000,
+      "amountNative": 10300000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "74DE3A0A-B5EC-4649-90B7-243C92250669",
+       "name": "Ceezer",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/ceezer-74de3a0a",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Cleantech"
+       ]
+      },
+      "investors": [
+       "Picus Capital",
+       "Norrsken VC",
+       "HV Capital",
+       "Carbon Removal Partners"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     },
+     {
+      "id": "413D564A-84E2-4293-B76C-A932BFD75C8C",
+      "url": "/deals/413D564A-84E2-4293-B76C-A932BFD75C8C",
+      "pageUrl": "https://funding.tech.eu/deals/413D564A-84E2-4293-B76C-A932BFD75C8C",
+      "date": "2024-01-24",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 15000000,
+      "amountEurStored": 15000000,
+      "amountNative": 15000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A9CBC2C6-A204-42C4-95CD-2405DBCE87C3",
+       "name": "Packmatic",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/packmatic-a9cbc2c6",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Transportation"
+       ]
+      },
+      "investors": [
+       "HV Capital",
+       "xdeck",
+       "EQT Ventures"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     }
+    ],
+    "nextCursor": "2024-01-24__413D564A-84E2-4293-B76C-A932BFD75C8C",
+    "count": 100,
+    "appliedFilters": {
+     "country": "Germany",
+     "stage": "Series A",
+     "minAmountEur": 5000000,
+     "from": "2024-01-01",
+     "to": "2025-12-31"
+    },
+    "source": "Tech.eu Funding Explorer",
+    "methodology": "https://funding.tech.eu/methodology",
+    "incrementalSync": "https://funding.tech.eu/api/v1/changes"
+   }
+  },
+  {
+   "url": "https://funding.tech.eu/api/v1/rounds?country=Germany&stage=Series+A&from=2024-01-01&to=2025-12-31&minAmount=5000000&limit=100&after=2024-01-24__413D564A-84E2-4293-B76C-A932BFD75C8C",
+   "accessed": "2026-12-11T09:06:28Z",
+   "response": {
+    "data": [
+     {
+      "id": "C2CAFE68-10EC-4706-9817-A85CA348FD05",
+      "url": "/deals/C2CAFE68-10EC-4706-9817-A85CA348FD05",
+      "pageUrl": "https://funding.tech.eu/deals/C2CAFE68-10EC-4706-9817-A85CA348FD05",
+      "date": "2024-01-16",
+      "stage": "Series A",
+      "rawRoundType": "series a",
+      "amountEur": 8000000,
+      "amountEurStored": 8000000,
+      "amountNative": 8000000,
+      "currency": "EUR",
+      "fx": {
+       "rate": 1,
+       "asOf": null,
+       "source": "ECB"
+      },
+      "company": {
+       "id": "A5308401-83B7-4940-8439-F28FC311F370",
+       "name": "Pliant",
+       "country": "Germany",
+       "pageUrl": "https://funding.tech.eu/companies/pliant-a5308401",
+       "city": "Berlin",
+       "founded": null,
+       "sectors": [
+        "Fintech"
+       ]
+      },
+      "investors": [
+       "Molten Ventures",
+       "Motive Ventures",
+       "Alstin Capital",
+       "SBI Investment"
+      ],
+      "source": {
+       "domain": "tech.eu",
+       "tier": "own"
+      },
+      "confidence": "high"
+     }
+    ],
+    "nextCursor": null,
+    "count": 1,
+    "appliedFilters": {
+     "country": "Germany",
+     "stage": "Series A",
+     "minAmountEur": 5000000,
+     "from": "2024-01-01",
+     "to": "2025-12-31"
+    },
+    "source": "Tech.eu Funding Explorer",
+    "methodology": "https://funding.tech.eu/methodology",
+    "incrementalSync": "https://funding.tech.eu/api/v1/changes"
+   }
+  }
+ ]
+}
